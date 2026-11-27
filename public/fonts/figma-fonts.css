@@ -314,4 +314,18 @@
   font-display: swap;
 }
 
-/* PP Right Serif (Figma: Medium + Bold Italic) — awaiting upload of those .otf files */
+/* ——— PP Right Serif (Figma: Medium + Bold Italic) ——— */
+@font-face {
+  font-family: "PP Right Serif";
+  src: url("/fonts/figma/pp-right-serif/PPRightSerif-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Serif";
+  src: url("/fonts/figma/pp-right-serif/PPRightSerif-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
