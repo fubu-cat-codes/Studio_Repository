@@ -21,8 +21,10 @@ export function Hero() {
         </h1>
         <p className="hero__lede">
           For many locals, starting a family is both an expected and celebrated
-          milestone—but what does that same journey look like for queer couples
-          in Singapore?
+          milestone—
+          <br />
+          but what does that same journey look like for queer couples in
+          Singapore?
         </p>
       </div>
     </section>
