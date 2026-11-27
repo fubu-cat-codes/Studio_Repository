@@ -1,11 +1,13 @@
 :root {
+  /* Render Figma 1512 artboard metrics at 80% */
+  --figma-scale: 0.8;
   --pink: #f81495;
   --blue: #1fb0fe;
   --brown: #6c483b;
   --brown-muted: #62473c;
   --white: #ffffff;
   --black: #111111;
-  --nav-h: 69px;
+  --nav-h: 55.2px;
   --page-max: 1512px;
   --timeline-gutter: clamp(8.5rem, 40.5vw, 38.25rem);
   /* Exact Figma family names first; licensed/local copies win when present. */
@@ -34,7 +36,7 @@ html {
 
 body {
   margin: 0;
-  min-width: 320px;
+  min-width: 256px;
   background: var(--white);
 }
 
@@ -91,8 +93,8 @@ button {
 .nav__link {
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: 26px;
-  line-height: 26.52px;
+  font-size: 20.8px;
+  line-height: 21.216px;
   color: var(--white);
   letter-spacing: 0;
   text-transform: none;
@@ -144,7 +146,7 @@ button {
 .hero__content {
   position: relative;
   z-index: 2;
-  width: min(904px, 92vw);
+  width: min(723.2px, 92vw);
   padding: clamp(2.5rem, 6vw, 4.75rem) 0 clamp(3rem, 8vw, 6rem);
   display: flex;
   flex-direction: column;
@@ -160,7 +162,7 @@ button {
 }
 
 .hero__logo {
-  width: min(904px, 100%);
+  width: min(723.2px, 100%);
   height: auto;
   margin: 0 auto;
   filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.25));
@@ -171,8 +173,8 @@ button {
   max-width: 43rem;
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 20px;
-  line-height: 24px;
+  font-size: 16px;
+  line-height: 19.2px;
   color: var(--white);
   animation: rise 1s ease 0.18s both;
   text-transform: none;
@@ -191,25 +193,25 @@ button {
   justify-content: space-between;
   gap: 2rem;
   align-items: start;
-  max-width: 1172px;
+  max-width: 937.6px;
 }
 
 .intro__col {
   font-family: var(--font-sans);
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   color: var(--brown);
   font-weight: 400;
   text-transform: none;
 }
 
 .intro__col--left {
-  width: 568px;
+  width: 454.4px;
   max-width: 100%;
 }
 
 .intro__col--right {
-  width: 552px;
+  width: 441.6px;
   max-width: 100%;
 }
 
@@ -223,13 +225,13 @@ button {
 
 .intro__footnote {
   margin-top: 0.95rem !important;
-  font-size: 11px;
-  line-height: 13.2px;
+  font-size: 8.8px;
+  line-height: 10.56px;
   color: var(--brown);
 }
 
 .intro__footnote sup {
-  font-size: 7px;
+  font-size: 5.6px;
   font-weight: 600;
   margin-right: 0.15rem;
 }
@@ -261,7 +263,7 @@ button {
   margin: 0 auto;
   padding: 0.35rem clamp(1rem, 4.5vw, 9.75rem) 0.15rem;
   text-align: right;
-  font-size: 16.2px;
+  font-size: 12.96px;
   font-weight: 400;
   font-style: italic;
   color: var(--brown);
@@ -311,7 +313,7 @@ button {
   position: absolute;
   right: 3.4rem;
   top: calc(100% + 0.25rem);
-  width: 1.5px;
+  width: 1.2px;
   height: 11rem;
   background: var(--brown);
   opacity: 0.7;
@@ -327,9 +329,9 @@ button {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 475;
-  font-size: 88px;
-  line-height: 101.2px;
-  letter-spacing: 1.76px;
+  font-size: 70.4px;
+  line-height: 80.96px;
+  letter-spacing: 1.408px;
   color: var(--brown);
   text-transform: none;
   font-variation-settings: "wght" 475, "wdth" 100;
@@ -341,14 +343,14 @@ button {
   justify-content: center;
   min-height: 2.15rem;
   padding: 0.35rem 0.9rem;
-  border-radius: 999px;
+  border-radius: 799.2px;
   background: var(--pink);
   color: var(--white);
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 700;
-  font-size: 20px;
-  line-height: 22.85px;
+  font-size: 16px;
+  line-height: 18.28px;
   white-space: nowrap;
   text-transform: none;
 }
@@ -366,7 +368,7 @@ button {
 
 .timeline__body {
   position: relative;
-  max-width: 596px;
+  max-width: 476.8px;
   width: 100%;
   cursor: pointer;
   min-height: 8.5rem;
@@ -379,7 +381,7 @@ button {
 
 .timeline__body:focus-visible {
   outline: 2px solid var(--blue);
-  outline-offset: 6px;
+  outline-offset: 4.8px;
 }
 
 .timeline__panel {
@@ -407,7 +409,7 @@ button {
   padding-bottom: 0.5rem;
   /* Allow scrap photos to sit where Figma places them (incl. slight overflow) */
   overflow: visible;
-  min-height: 208px;
+  min-height: 166.4px;
 }
 
 /* Active: summary enters flow (row grows); default leaves flow (no overlap). */
@@ -432,9 +434,9 @@ button {
   margin: 0 0 0.65rem;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: 36px;
-  line-height: 41.4px;
-  letter-spacing: 0.72px;
+  font-size: 28.8px;
+  line-height: 33.12px;
+  letter-spacing: 0.576px;
   color: var(--brown);
   text-transform: none;
   white-space: pre-line;
@@ -448,8 +450,8 @@ button {
 .timeline__copy {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 16px;
-  line-height: 19.2px;
+  font-size: 12.8px;
+  line-height: 15.36px;
   font-weight: 500;
   color: var(--brown);
   text-transform: none;
@@ -464,7 +466,7 @@ button {
   background-image: linear-gradient(currentColor, currentColor);
   background-position: 0 100%;
   background-repeat: no-repeat;
-  background-size: 100% 1.5px;
+  background-size: 100% 1.2px;
   padding-bottom: 0.08em;
 }
 
@@ -478,14 +480,24 @@ button {
   background-image: linear-gradient(var(--blue), var(--blue));
 }
 
+/* Headline + scraps share one coordinate space (Figma WText × 0.8) */
+.summary-stage {
+  position: relative;
+  max-width: 100%;
+  margin-top: 0.15rem;
+  overflow: visible;
+}
+
 .summary-headline {
-  margin: 0.15rem 0 0;
+  position: relative;
+  z-index: 1;
+  margin: 0;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 90px;
+  font-size: 72px;
   line-height: 0.9;
   letter-spacing: 0.02em;
-  max-width: 607px;
+  width: 100%;
   /* Figma textCase: UPPER on all WText headlines */
   text-transform: uppercase;
   white-space: pre-wrap;
@@ -501,11 +513,13 @@ button {
 }
 
 .summary-note {
+  position: relative;
+  z-index: 1;
   margin: 0.35rem 0 0;
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 400;
-  font-size: 32px;
+  font-size: 25.6px;
   line-height: 1;
   letter-spacing: 0.02em;
   color: var(--pink);
@@ -514,8 +528,12 @@ button {
 }
 
 .summary-scraps {
+  /* Anchor to headline box origin so left/top match Figma text→image offsets */
   position: absolute;
-  inset: 0;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
   z-index: 2;
 }
@@ -572,8 +590,8 @@ button {
   font-style: italic;
   font-weight: 700;
   font-optical-sizing: auto;
-  font-size: 50.33px;
-  line-height: 57.5px;
+  font-size: 40.264px;
+  line-height: 46px;
   text-transform: none;
 }
 
@@ -584,8 +602,8 @@ button {
   margin-top: clamp(1.5rem, 3vw, 2.35rem);
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 24px;
-  line-height: 28.8px;
+  font-size: 19.2px;
+  line-height: 23.04px;
   color: var(--white);
   transition: transform 0.25s ease;
   text-transform: none;
@@ -595,7 +613,7 @@ button {
   background-image: linear-gradient(currentColor, currentColor);
   background-position: 0 100%;
   background-repeat: no-repeat;
-  background-size: 100% 1.5px;
+  background-size: 100% 1.2px;
 }
 
 .cta-band__link:hover {
@@ -611,7 +629,7 @@ button {
 
 .schemes__lede-wrap {
   margin: 0 auto;
-  max-width: 987px;
+  max-width: 789.6px;
   padding: 0 clamp(1rem, 4.5vw, 9.75rem);
   text-align: center;
 }
@@ -619,8 +637,8 @@ button {
 .schemes__lede {
   margin: 0 0 1.35em;
   font-family: var(--font-sans);
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   font-weight: 400;
   color: var(--brown);
   text-transform: none;
@@ -632,8 +650,8 @@ button {
   font-family: var(--font-sans);
   font-style: italic;
   font-weight: 300;
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   text-transform: none;
 }
 
@@ -650,8 +668,8 @@ button {
   color: var(--white);
   font-family: var(--font-sans);
   font-weight: 700;
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   text-align: left;
   padding: 1rem clamp(1rem, 4.5vw, 9.75rem);
   text-transform: none;
@@ -666,8 +684,8 @@ button {
   padding: 1.15rem clamp(1rem, 4.5vw, 9.75rem);
   border-top: 1px solid var(--brown);
   border-bottom: 1px solid var(--brown);
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   color: var(--brown);
   text-transform: none;
 }
@@ -769,7 +787,7 @@ button {
   margin: 0 auto 1.25rem;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: 72px;
+  font-size: 57.6px;
   line-height: 1.05;
   letter-spacing: 0;
   max-width: 54rem;
@@ -782,8 +800,8 @@ button {
   max-width: 60.5rem;
   font-family: var(--font-sans);
   font-weight: 400;
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   text-transform: none;
 }
 
@@ -822,20 +840,20 @@ button {
   font-family: var(--font-quote);
   font-style: italic;
   font-weight: 700;
-  font-size: 80px;
+  font-size: 64px;
   line-height: 1.05;
   text-transform: none;
 }
 
 .lived-hero--cameron .lived-hero__names {
-  font-size: 72px;
+  font-size: 57.6px;
 }
 
 .lived-hero__role {
   margin: 0 0 1.5rem;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: 46.77px;
+  font-size: 37.416px;
   line-height: 1.1;
   text-transform: none;
 }
@@ -845,19 +863,19 @@ button {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 500;
-  font-size: 22px;
+  font-size: 17.6px;
   line-height: 1.25;
   max-width: 35rem;
   text-transform: none;
 }
 
 .lived-hero--cameron .lived-hero__quote {
-  font-size: 23.69px;
+  font-size: 18.952px;
 }
 
 .lived-hero__attr {
   margin: 0.85rem 0 0;
-  font-size: 18px;
+  font-size: 14.4px;
   font-weight: 400;
   text-transform: none;
 }
@@ -875,22 +893,22 @@ button {
   justify-content: space-between;
   gap: 2rem;
   align-items: start;
-  max-width: 1226px;
+  max-width: 980.8px;
 }
 
 .lived-body__col {
   position: relative;
   font-family: var(--font-sans);
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   font-weight: 400;
   color: #49362e;
   text-transform: none;
-  max-width: 536px;
+  max-width: 428.8px;
 }
 
 .lived-body__col:last-child {
-  max-width: 554px;
+  max-width: 443.2px;
 }
 
 .lived-body__col p {
@@ -904,7 +922,7 @@ button {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 500;
-  font-size: 22px;
+  font-size: 17.6px;
   line-height: 1.15;
   color: #49362e;
   position: relative;
@@ -918,7 +936,7 @@ button {
   top: 0.5rem;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 304px;
+  font-size: 243.2px;
   line-height: 0.85;
   color: rgba(248, 20, 149, 0.08);
   pointer-events: none;
@@ -932,7 +950,7 @@ button {
 }
 
 .lived-footnote {
-  font-size: 11px !important;
+  font-size: 8.8px !important;
   margin-top: 1.25rem !important;
 }
 
@@ -940,7 +958,7 @@ button {
   margin: 1.5rem 0 0;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: 25.29px;
+  font-size: 20.232px;
   line-height: 1.25;
   color: #ec168f;
   text-transform: none;
@@ -951,7 +969,7 @@ button {
   margin-top: 0.75rem;
   font-family: var(--font-sans);
   font-style: normal;
-  font-size: 18.38px;
+  font-size: 14.704px;
   text-align: right;
   text-transform: none;
 }
@@ -966,7 +984,7 @@ button {
   margin-top: 2rem;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: 131px;
+  font-size: 104.8px;
   line-height: 1.15;
   color: rgba(248, 20, 149, 0.35);
   text-transform: none;
@@ -981,7 +999,7 @@ button {
   text-align: center;
   font-style: italic;
   font-weight: 400;
-  font-size: 18px;
+  font-size: 14.4px;
   font-weight: 300;
   color: #49362e;
   text-transform: none;
@@ -992,7 +1010,7 @@ button {
   background-image: linear-gradient(currentColor, currentColor);
   background-position: 0 100%;
   background-repeat: no-repeat;
-  background-size: 100% 1.5px;
+  background-size: 100% 1.2px;
   transition: color 0.2s ease;
 }
 
@@ -1029,7 +1047,7 @@ button {
   margin: 0;
   font-family: var(--font-sans);
   font-weight: 700;
-  font-size: 18px;
+  font-size: 14.4px;
   color: var(--brown);
   text-transform: none;
 }
@@ -1041,22 +1059,22 @@ button {
 }
 
 .tag--sm {
-  min-height: 25px;
+  min-height: 20px;
   padding: 0.15rem 0.65rem;
-  font-size: 16px;
-  line-height: 18.75px;
+  font-size: 12.8px;
+  line-height: 15px;
   text-transform: none;
 }
 
 .resource__copy {
-  max-width: 617px;
+  max-width: 493.6px;
 }
 
 .resource__body {
   margin: 0;
   font-family: var(--font-sans);
-  font-size: 18px;
-  line-height: 21.6px;
+  font-size: 14.4px;
+  line-height: 17.28px;
   font-weight: 700;
   color: var(--brown);
   text-transform: none;
@@ -1108,7 +1126,7 @@ button {
   margin: 0 0 0.4rem;
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 15px;
+  font-size: 12px;
   line-height: 1.25;
   font-weight: 400;
   text-transform: none;
@@ -1116,7 +1134,7 @@ button {
 
 .reading-card__cite {
   margin: 0;
-  font-size: 15px;
+  font-size: 12px;
   line-height: 1.25;
   font-weight: 400;
   opacity: 0.95;

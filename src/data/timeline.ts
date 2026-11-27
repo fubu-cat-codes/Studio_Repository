@@ -7,7 +7,7 @@ export type TimelineScrap = {
   height: number;
   /** CSS class for Figma image filters */
   treatment: "none" | "mono" | "mono-contrast" | "repeal-a" | "repeal-b";
-  /** Optional absolute offset within the summary scrap stage (Figma px) */
+  /** Absolute offset within summary stage (Figma px × 0.8) */
   left?: number;
   top?: number;
 };
@@ -19,11 +19,13 @@ export type TimelineEntry = {
   title: string;
   /** Exact Figma body copy; paragraphs split on blank lines from the text node */
   paragraphs: string[];
-  /** Exact Figma text-box width (px at 1512 artboard) */
+  /** Figma text-box width × 0.8 (px) */
   bodyWidth: number;
   underlines: { text: string; accent: TimelineAccent }[];
   summary: {
     headline: string;
+    /** Figma WText headline box width × 0.8 — scrap offsets relative to this */
+    headlineWidth: number;
     accent: TimelineAccent;
     note?: string;
     images?: TimelineScrap[];
@@ -36,7 +38,7 @@ export const timeline: TimelineEntry[] = [
     year: "1938",
     tags: [{ label: "Basic Rights", accent: "pink" }],
     title: "Section 377A Introduced",
-    bodyWidth: 511,
+    bodyWidth: 408.8,
     paragraphs: [
       "Introduced under British colonial rule, Section 377A criminalised acts of “gross indecency” between men, including consensual same-sex relations.",
       "For decades, the law reinforced a climate of fear, stigma and silence for queer individuals.",
@@ -47,15 +49,16 @@ export const timeline: TimelineEntry[] = [
     ],
     summary: {
       headline: "consensual relations between gay men are illegal",
+      headlineWidth: 462.4,
       accent: "pink",
       images: [
         {
           src: "/assets/timeline/1938-scrap.png",
-          width: 193,
-          height: 88,
+          width: 154.4,
+          height: 70.4,
           treatment: "none",
-          left: 367,
-          top: 11,
+          left: 293.6,
+          top: 8.8,
         },
       ],
     },
@@ -65,7 +68,7 @@ export const timeline: TimelineEntry[] = [
     year: "1961",
     tags: [{ label: "Marriage", accent: "pink" }],
     title: "Women's Charter: Section 12(1) Enacted",
-    bodyWidth: 576,
+    bodyWidth: 460.8,
     paragraphs: [
       "The Women’s Charter established Singapore’s framework for civil marriage.",
       "Section 12(1) states that marriages between persons who are not respectively male and female are void. This applies to marriages solemnised both in Singapore and overseas.",
@@ -78,23 +81,24 @@ export const timeline: TimelineEntry[] = [
     ],
     summary: {
       headline: "marriage between same-sex couples are void",
+      headlineWidth: 446.4,
       accent: "pink",
       images: [
         {
           src: "/assets/timeline/1961-a.png",
-          width: 123,
-          height: 69,
+          width: 98.4,
+          height: 55.2,
           treatment: "mono",
-          left: 33,
-          top: 169,
+          left: 8,
+          top: 135.2,
         },
         {
           src: "/assets/timeline/1961-b.png",
-          width: 123,
-          height: 69,
+          width: 98.4,
+          height: 55.2,
           treatment: "mono",
-          left: 445,
-          top: 169,
+          left: 337.6,
+          top: 135.2,
         },
       ],
     },
@@ -104,7 +108,7 @@ export const timeline: TimelineEntry[] = [
     year: "1996",
     tags: [{ label: "Marriage", accent: "blue" }],
     title: "Women's Charter: Section 12(2-3) Amended",
-    bodyWidth: 584,
+    bodyWidth: 467.2,
     paragraphs: [
       "In 1991, the High Court invalidated a marriage between a transgender man and a cisgender woman, creating barriers for transgender individuals seeking to marry in accordance with their gender identity.",
       "Following this ruling, the Women's Charter through\u00a0Section 12(2) and 12(3) was amended in 1996 to allow post-operative transgender individuals to marry in accordance with their legally recognised sex.",
@@ -117,6 +121,7 @@ export const timeline: TimelineEntry[] = [
     ],
     summary: {
       headline: "Post-op trans* people can marry",
+      headlineWidth: 485.6,
       accent: "blue",
       note: "*Only valid if the couple is heterosexual",
     },
@@ -126,7 +131,7 @@ export const timeline: TimelineEntry[] = [
     year: "2022",
     tags: [{ label: "Adoption", accent: "pink" }],
     title: "Adoption of Children Act: Section 4 Passed",
-    bodyWidth: 584,
+    bodyWidth: 467.2,
     paragraphs: [
       "Passed in 2022, the Adoption of Children Act restricts joint adoption applications under Section 4 to couples whose marriages are legally recognised in Singapore.",
       "This excludes queer couples from adopting children jointly.",
@@ -137,6 +142,7 @@ export const timeline: TimelineEntry[] = [
     ],
     summary: {
       headline: "QUEER COUPLES    RESTRICTED FROM ADOPTING TOGETHER",
+      headlineWidth: 485.6,
       accent: "pink",
     },
   },
@@ -148,7 +154,7 @@ export const timeline: TimelineEntry[] = [
       { label: "Family", accent: "pink" },
     ],
     title: "Constitution of the Republic of Singapore: Article 156 Introduced",
-    bodyWidth: 596,
+    bodyWidth: 476.8,
     paragraphs: [
       "Introduced alongside the repeal of Section 377A, Article 156 of the Constitution protects the Government’s ability to define and promote marriage as a union between a man and a woman.",
       "It also shields marriage-related laws and government policies based on this definition from constitutional challenges, including those concerning housing, adoption and other areas of public life.",
@@ -165,15 +171,16 @@ export const timeline: TimelineEntry[] = [
     ],
     summary: {
       headline: "reinforces the state’s narrow definition of family",
+      headlineWidth: 485.6,
       accent: "pink",
       images: [
         {
           src: "/assets/timeline/156-scrap.png",
-          width: 160,
-          height: 91,
+          width: 128,
+          height: 72.8,
           treatment: "mono-contrast",
-          left: 417,
-          top: 41,
+          left: 333.6,
+          top: 32.8,
         },
       ],
     },
@@ -183,7 +190,7 @@ export const timeline: TimelineEntry[] = [
     year: "2023",
     tags: [{ label: "Basic Rights", accent: "blue" }],
     title: "Section 377A Repealed",
-    bodyWidth: 551,
+    bodyWidth: 440.8,
     paragraphs: [
       "The Repeal 377A Campaign was launched in 2007, gathering 8,120 signatures in an open letter to the Prime Minister.",
       "After five constitutional challenges were filed against Section 377A between 2010 and 2019, then-Prime Minister Lee Hsien Loong announced its repeal in 2022. It officially took effect on January 2023.",
@@ -191,23 +198,24 @@ export const timeline: TimelineEntry[] = [
     underlines: [{ text: "repeal in 2022.", accent: "blue" }],
     summary: {
       headline: "relations BETWEEN      GAY MEN NOW LEGAL",
+      headlineWidth: 531.2,
       accent: "blue",
       images: [
         {
           src: "/assets/timeline/2022-repeal-a.png",
-          width: 152,
-          height: 81,
+          width: 121.6,
+          height: 64.8,
           treatment: "repeal-a",
-          left: 59,
-          top: -62,
+          left: 53.6,
+          top: -49.6,
         },
         {
           src: "/assets/timeline/2022-repeal-b.png",
-          width: 170,
-          height: 90,
+          width: 136,
+          height: 72,
           treatment: "repeal-b",
-          left: 423,
-          top: 152,
+          left: 344.8,
+          top: 121.6,
         },
       ],
     },
@@ -217,7 +225,7 @@ export const timeline: TimelineEntry[] = [
     year: null,
     tags: [{ label: "Parenthood", accent: "pink" }],
     title: "Healthcare Services Regulations: \nRegulation 31 Implemented",
-    bodyWidth: 596,
+    bodyWidth: 476.8,
     paragraphs: [
       "Introduced in 2023, the Healthcare Services (Assisted Reproduction Service) Regulations established the regulatory framework for assisted reproduction services. Elective egg freezing became available to women aged 21 to below 38 from July that year.",
       "However, only legally married couples can use the frozen eggs for procreation, excluding queer couples from accessing this pathway to parenthood.",
@@ -230,6 +238,7 @@ export const timeline: TimelineEntry[] = [
     ],
     summary: {
       headline: "QUEER women BARRED from REPRODUCTIVE ASSISTANCE",
+      headlineWidth: 517.6,
       accent: "pink",
     },
   },

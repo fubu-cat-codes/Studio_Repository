@@ -107,34 +107,39 @@ function TimelineItem({
               </span>
             ))}
           </p>
-          <p
-            className={`summary-headline summary-headline--${entry.summary.accent}`}
+          <div
+            className="summary-stage"
+            style={{ width: entry.summary.headlineWidth }}
           >
-            {entry.summary.headline}
-          </p>
-          {entry.summary.note ? (
-            <p className="summary-note">{entry.summary.note}</p>
-          ) : null}
-          {entry.summary.images?.length ? (
-            <div className="summary-scraps" aria-hidden="true">
-              {entry.summary.images.map((img) => (
-                <img
-                  key={img.src}
-                  src={img.src}
-                  alt=""
-                  width={img.width}
-                  height={img.height}
-                  className={`summary-scrap summary-scrap--${img.treatment}`}
-                  style={{
-                    width: img.width,
-                    height: img.height,
-                    ...(img.left != null ? { left: img.left } : null),
-                    ...(img.top != null ? { top: img.top } : null),
-                  }}
-                />
-              ))}
-            </div>
-          ) : null}
+            {entry.summary.images?.length ? (
+              <div className="summary-scraps" aria-hidden="true">
+                {entry.summary.images.map((img) => (
+                  <img
+                    key={img.src}
+                    src={img.src}
+                    alt=""
+                    width={img.width}
+                    height={img.height}
+                    className={`summary-scrap summary-scrap--${img.treatment}`}
+                    style={{
+                      width: img.width,
+                      height: img.height,
+                      left: img.left ?? 0,
+                      top: img.top ?? 0,
+                    }}
+                  />
+                ))}
+              </div>
+            ) : null}
+            <p
+              className={`summary-headline summary-headline--${entry.summary.accent}`}
+            >
+              {entry.summary.headline}
+            </p>
+            {entry.summary.note ? (
+              <p className="summary-note">{entry.summary.note}</p>
+            ) : null}
+          </div>
         </div>
       </div>
     </article>
