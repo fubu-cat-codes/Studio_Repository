@@ -956,7 +956,8 @@ button {
 }
 
 .lived-hero--cally .lived-hero__quote {
-  max-width: 22rem; /* shorter measure than shared 28rem */
+  /* Wide enough that forced <br> lines match the Figma breaks */
+  max-width: 34rem;
 }
 
 .lived-hero__attr {

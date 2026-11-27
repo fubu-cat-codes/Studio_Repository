@@ -20,11 +20,13 @@ export function LivedExperiencesPage() {
             <h1 className="lived-hero__names">Cally &amp; Ching</h1>
             <p className="lived-hero__role">An Intended 2-Mother Family</p>
             <blockquote className="lived-hero__quote">
-              “We choose to raise our family here because
+              “We choose to raise our family here because we are
               <br />
-              we are Singaporeans. I have fierce love for our community. But as
-              I grow older, I feel that the country has less love for me. The
-              more you love, the more it hurts.”
+              Singaporeans. I have fierce love for our community. But as
+              <br />
+              I grow older, I feel that the country has less love for me.
+              <br />
+              The more you love, the more it hurts.”
             </blockquote>
             <p className="lived-hero__attr">- Ching Sia</p>
           </div>
