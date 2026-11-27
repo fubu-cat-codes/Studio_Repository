@@ -178,14 +178,14 @@ button {
 }
 
 .hero__lede {
-  /* Figma: Innovator Grotesk Medium */
+  /* Figma: Innovator Grotesk Medium — size × 0.95 */
   margin: 0;
   max-width: 43rem;
   font-family: var(--font-sans);
   font-weight: 500;
   font-style: normal;
-  font-size: 16px;
-  line-height: 19.2px;
+  font-size: 15.2px;
+  line-height: 18.24px;
   color: var(--white);
   animation: rise 1s ease 0.18s both;
   text-transform: none;
