@@ -118,8 +118,9 @@ export function LivedExperiencesPage() {
             <h2 className="lived-hero__names">Cameron &amp; Andre</h2>
             <p className="lived-hero__role">An Intended 2-Father Family</p>
             <blockquote className="lived-hero__quote">
-              “Let's just get ready and put on our armor because whatever that
-              comes to us, we'll have to deal with it.”
+              “Let's just get ready and put on our armor because
+              <br />
+              whatever that comes to us, we'll have to deal with it.”
             </blockquote>
             <p className="lived-hero__attr">- Andre</p>
           </div>
