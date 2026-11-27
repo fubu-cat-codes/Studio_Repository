@@ -1,6 +1,6 @@
 export function Intro() {
   return (
-    <section className="intro reveal" aria-label="Context">
+    <section className="intro" aria-label="Context">
       <div className="intro__grid">
         <div className="intro__col">
           <p>

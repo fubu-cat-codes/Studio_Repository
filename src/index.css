@@ -146,12 +146,12 @@ button {
   align-items: center;
   text-align: center;
   gap: clamp(0.35rem, 1.5vw, 0.85rem);
-  animation: rise 0.9s ease both;
 }
 
 .hero__title {
   margin: 0;
   width: 100%;
+  animation: rise 0.9s ease both;
 }
 
 .hero__logo {
@@ -169,6 +169,7 @@ button {
   font-size: clamp(0.95rem, 1.35vw, 1.255rem);
   line-height: 1.2;
   color: var(--white);
+  animation: rise 1s ease 0.18s both;
 }
 
 /* ---------- Intro ---------- */
@@ -256,6 +257,16 @@ button {
   align-items: start;
   padding: 1.15rem 0 1.85rem;
   position: relative;
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity 0.55s ease,
+    transform 0.55s ease;
+}
+
+.timeline__item.is-inview {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 .timeline__meta {
@@ -328,6 +339,11 @@ button {
   max-width: 42rem;
   cursor: pointer;
   min-height: 8.5rem;
+  z-index: 1;
+}
+
+.timeline__item.is-active .timeline__body {
+  z-index: 4;
 }
 
 .timeline__body:focus-visible {
@@ -335,8 +351,46 @@ button {
   outline-offset: 6px;
 }
 
-.timeline__panel[hidden] {
-  display: none;
+.timeline__panel {
+  transition:
+    opacity 0.35s ease,
+    transform 0.35s ease;
+}
+
+.timeline__default {
+  position: relative;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.timeline__summary {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  opacity: 0;
+  transform: translateY(10px);
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.97) 0%,
+    rgba(255, 255, 255, 0.97) 85%,
+    rgba(255, 255, 255, 0.88) 100%
+  );
+  padding-bottom: 1.25rem;
+}
+
+.timeline__item.is-active .timeline__default {
+  opacity: 0;
+  transform: translateY(-8px);
+  pointer-events: none;
+}
+
+.timeline__item.is-active .timeline__summary {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
 }
 
 .timeline__title {
@@ -424,11 +478,25 @@ button {
   object-fit: cover;
   filter: grayscale(1) contrast(1.05);
   box-shadow: 3px 4px 0 rgba(108, 72, 59, 0.12);
-  transform: rotate(-2deg);
+  opacity: 0;
+  transform: translateY(8px) rotate(-2deg);
+  transition:
+    opacity 0.4s ease 0.08s,
+    transform 0.4s ease 0.08s;
 }
 
 .summary-scraps img:nth-child(2) {
-  transform: rotate(3deg);
+  transform: translateY(8px) rotate(3deg);
+}
+
+.timeline__item.is-active .summary-scraps img {
+  opacity: 1;
+  transform: translateY(0) rotate(-2deg);
+}
+
+.timeline__item.is-active .summary-scraps img:nth-child(2) {
+  transition-delay: 0.14s;
+  transform: translateY(0) rotate(3deg);
 }
 
 /* ---------- CTA band ---------- */
@@ -470,7 +538,7 @@ button {
 }
 
 .cta-band__link:hover {
-  transform: translateX(4px);
+  transform: translateX(8px);
 }
 
 /* ---------- Schemes ---------- */
@@ -577,8 +645,17 @@ button {
   }
 }
 
-.reveal {
-  animation: rise 0.8s ease both;
+.reveal-block {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+
+.reveal-block.is-inview {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -587,6 +664,14 @@ button {
   *::after {
     animation: none !important;
     transition: none !important;
+  }
+
+  .reveal-block,
+  .timeline__item,
+  .timeline__panel,
+  .summary-scraps img {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 

@@ -1,5 +1,6 @@
 import { useState, type ReactNode } from "react";
 import { timeline, type TimelineEntry } from "../data/timeline";
+import { useInView } from "../hooks/useInView";
 
 function underlineText(
   text: string,
@@ -27,11 +28,24 @@ function underlineText(
   return nodes;
 }
 
-function TimelineItem({ entry }: { entry: TimelineEntry }) {
+function TimelineItem({
+  entry,
+  index,
+}: {
+  entry: TimelineEntry;
+  index: number;
+}) {
   const [active, setActive] = useState(false);
+  const { ref, inView } = useInView<HTMLElement>();
 
   return (
-    <article className={`timeline__item${active ? " is-active" : ""}`}>
+    <article
+      ref={ref}
+      className={`timeline__item${active ? " is-active" : ""}${
+        inView ? " is-inview" : ""
+      }`}
+      style={{ transitionDelay: `${Math.min(index, 5) * 60}ms` }}
+    >
       <div className="timeline__meta">
         {entry.year ? <p className="timeline__year">{entry.year}</p> : null}
         <div className={entry.tags.length > 1 ? "tag-stack" : undefined}>
@@ -57,7 +71,10 @@ function TimelineItem({ entry }: { entry: TimelineEntry }) {
         onFocus={() => setActive(true)}
         onBlur={() => setActive(false)}
       >
-        <div className="timeline__panel timeline__default" hidden={active}>
+        <div
+          className="timeline__panel timeline__default"
+          aria-hidden={active}
+        >
           <h3 className="timeline__title">{entry.title}</h3>
           {entry.paragraphs.map((p, i) => (
             <p className="timeline__copy" key={i}>
@@ -66,7 +83,10 @@ function TimelineItem({ entry }: { entry: TimelineEntry }) {
           ))}
         </div>
 
-        <div className="timeline__panel timeline__summary" hidden={!active}>
+        <div
+          className="timeline__panel timeline__summary"
+          aria-hidden={!active}
+        >
           <p
             className={`timeline__title${
               entry.summary.accent === "pink" ? " timeline__title--hot" : ""
@@ -100,8 +120,8 @@ export function Timeline() {
     <>
       <p className="timeline-hint">Scroll over the text to see it summarised</p>
       <section className="timeline" aria-label="Policy timeline">
-        {timeline.map((entry) => (
-          <TimelineItem key={entry.id} entry={entry} />
+        {timeline.map((entry, index) => (
+          <TimelineItem key={entry.id} entry={entry} index={index} />
         ))}
       </section>
     </>

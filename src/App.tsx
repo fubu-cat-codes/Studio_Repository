@@ -4,6 +4,7 @@ import { Intro } from "./components/Intro";
 import { Timeline } from "./components/Timeline";
 import { CtaBand } from "./components/CtaBand";
 import { SchemesTable } from "./components/SchemesTable";
+import { Reveal } from "./components/Reveal";
 
 export default function App() {
   return (
@@ -11,10 +12,16 @@ export default function App() {
       <Nav />
       <main>
         <Hero />
-        <Intro />
+        <Reveal as="div">
+          <Intro />
+        </Reveal>
         <Timeline />
-        <CtaBand />
-        <SchemesTable />
+        <Reveal as="div">
+          <CtaBand />
+        </Reveal>
+        <Reveal as="div">
+          <SchemesTable />
+        </Reveal>
       </main>
     </div>
   );
