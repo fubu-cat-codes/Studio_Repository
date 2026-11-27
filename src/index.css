@@ -1209,6 +1209,8 @@ button {
 
 .resource__copy {
   max-width: 493.6px;
+  position: relative;
+  left: 100px;
 }
 
 .resource__body {
@@ -1228,6 +1230,8 @@ button {
   width: 100%;
   height: auto;
   object-fit: cover;
+  position: relative;
+  left: -100px;
 }
 
 /* ---------- Readings ---------- */
