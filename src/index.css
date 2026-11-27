@@ -342,6 +342,10 @@ button {
   transform: translateY(20px); /* was 5px; +15px */
 }
 
+.timeline__item--nudge-down-parenthood.is-inview {
+  transform: translateY(35px);
+}
+
 .timeline__item--nudge-up.is-inview {
   transform: translateY(-30px); /* was -20px; +10px more up */
 }

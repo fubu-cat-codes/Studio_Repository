@@ -44,7 +44,11 @@ function TimelineItem({
       className={`timeline__item${active ? " is-active" : ""}${
         inView ? " is-inview" : ""
       }${index < 3 ? " timeline__item--short-line" : ""}${
-        entry.id === "2022-adoption" ? " timeline__item--nudge-down" : ""
+        entry.id === "2022-adoption"
+          ? " timeline__item--nudge-down"
+          : entry.id === "2023-health"
+            ? " timeline__item--nudge-down-parenthood"
+            : ""
       }${entry.id === "2022-156" ? " timeline__item--nudge-up" : ""}`}
       style={{ transitionDelay: `${Math.min(index, 5) * 60}ms` }}
       onMouseEnter={() => setActive(true)}
