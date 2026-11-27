@@ -349,7 +349,7 @@ button {
   position: relative;
   z-index: 3;
   /* Nudge axis + body left; hover rail stays put */
-  left: -10px;
+  left: -15px;
 }
 
 .timeline__meta::after {
@@ -419,7 +419,7 @@ button {
   min-height: 8.5rem;
   z-index: 1;
   justify-self: start;
-  left: -10px;
+  left: -15px;
 }
 
 .timeline__item.is-active .timeline__body {
