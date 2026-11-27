@@ -1276,6 +1276,13 @@ button {
   background: rgba(255, 255, 255, 0.12);
 }
 
+/* SQ21: show full cover framing from reference */
+.reading-card--sq21 .reading-card__cover {
+  aspect-ratio: 566 / 918;
+  object-fit: cover;
+  object-position: center center;
+}
+
 .reading-card__title {
   /* Figma: Innovator Grotesk Regular Italic */
   margin: 0 0 0.4rem;

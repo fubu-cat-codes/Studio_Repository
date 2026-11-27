@@ -14,7 +14,12 @@ export function ReadingsPage() {
       <Reveal>
         <div className="readings__grid">
           {readings.map((item) => (
-            <article key={item.id} className="reading-card">
+            <article
+              key={item.id}
+              className={`reading-card${
+                item.id === "sq21" ? " reading-card--sq21" : ""
+              }`}
+            >
               <img
                 className="reading-card__cover"
                 src={item.image}
