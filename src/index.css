@@ -395,7 +395,7 @@ button {
 
 /* First three segments: stop short of next year padding (1961 / 1996 / 2022) */
 .timeline__item--short-line .timeline__meta::after {
-  height: calc(11rem - 2.5rem);
+  height: calc(11rem - 2.5rem - 15px);
 }
 
 /* Stop the axis at Parenthood — no line below the final tag */
