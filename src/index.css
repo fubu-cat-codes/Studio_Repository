@@ -10,11 +10,16 @@
   --nav-h: 55.2px;
   --page-max: 1512px;
   --timeline-gutter: clamp(8.5rem, 40.5vw, 38.25rem);
-  /* Exact Figma family names first; licensed/local copies win when present. */
+  /* Exact Figma family names (fallbacks only if a face fails to load). */
   --font-sans: "Innovator Grotesk", "General Sans", "Avenir Next", sans-serif;
   --font-display: "Queering", "Clash Display", "Arial Narrow", sans-serif;
-  --font-serif: "PP Right Serif", "Instrument Serif", "Times New Roman", serif;
-  --font-quote: "PP Right Serif", "Fraunces", "Instrument Serif", serif;
+  --font-serif: "PP Right Serif", "Times New Roman", serif;
+  --font-quote: "PP Right Serif", "Times New Roman", serif;
+  --font-instrument: "Instrument Serif", "Times New Roman", serif;
+  /* Queering VF instances used in Figma */
+  --queering-medium: "wght" 475, "wdth" 100;
+  --queering-medium-expanded: "wght" 475, "wdth" 150;
+  --queering-bold: "wght" 700, "wdth" 100;
   color: var(--brown);
   background: var(--white);
   font-family: var(--font-sans);
@@ -91,14 +96,15 @@ button {
 }
 
 .nav__link {
+  /* Figma: Queering Medium Expanded */
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 475;
   font-size: 20.8px;
   line-height: 21.216px;
   color: var(--white);
   letter-spacing: 0;
   text-transform: none;
-  font-variation-settings: "wght" 500, "wdth" 150;
+  font-variation-settings: var(--queering-medium-expanded);
   transition: opacity 0.2s ease;
 }
 
@@ -169,10 +175,12 @@ button {
 }
 
 .hero__lede {
+  /* Figma: Innovator Grotesk Medium */
   margin: 0;
   max-width: 43rem;
   font-family: var(--font-sans);
   font-weight: 500;
+  font-style: normal;
   font-size: 16px;
   line-height: 19.2px;
   color: var(--white);
@@ -197,11 +205,13 @@ button {
 }
 
 .intro__col {
+  /* Figma: Innovator Grotesk Regular */
   font-family: var(--font-sans);
   font-size: 14.4px;
   line-height: 17.28px;
   color: var(--brown);
   font-weight: 400;
+  font-style: normal;
   text-transform: none;
 }
 
@@ -245,9 +255,10 @@ button {
 }
 
 .intro__hint {
+  /* Figma: Innovator Grotesk Regular Italic */
   font-family: var(--font-sans);
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   margin-top: 0 !important;
 }
 
@@ -259,10 +270,12 @@ button {
 }
 
 .timeline-hint {
+  /* Figma: Innovator Grotesk Regular Italic */
   width: min(100%, var(--page-max));
   margin: 0 auto;
   padding: 0.35rem clamp(1rem, 4.5vw, 9.75rem) 0.15rem;
   text-align: right;
+  font-family: var(--font-sans);
   font-size: 12.96px;
   font-weight: 400;
   font-style: italic;
@@ -326,6 +339,7 @@ button {
 }
 
 .timeline__year {
+  /* Figma: Queering Medium Expanded */
   margin: 0;
   font-family: var(--font-display);
   font-weight: 475;
@@ -334,7 +348,7 @@ button {
   letter-spacing: 1.408px;
   color: var(--brown);
   text-transform: none;
-  font-variation-settings: "wght" 475, "wdth" 100;
+  font-variation-settings: var(--queering-medium-expanded);
 }
 
 .tag {
@@ -431,16 +445,17 @@ button {
 }
 
 .timeline__title {
+  /* Figma: Queering Medium Expanded */
   margin: 0 0 0.65rem;
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 475;
   font-size: 28.8px;
   line-height: 33.12px;
   letter-spacing: 0.576px;
   color: var(--brown);
   text-transform: none;
   white-space: pre-line;
-  font-variation-settings: "wght" 500, "wdth" 100;
+  font-variation-settings: var(--queering-medium-expanded);
 }
 
 .timeline__title--hot {
@@ -448,11 +463,13 @@ button {
 }
 
 .timeline__copy {
+  /* Figma: Innovator Grotesk Medium */
   margin: 0;
   font-family: var(--font-sans);
   font-size: 12.8px;
   line-height: 15.36px;
   font-weight: 500;
+  font-style: normal;
   color: var(--brown);
   text-transform: none;
 }
@@ -489,6 +506,7 @@ button {
 }
 
 .summary-headline {
+  /* Figma: Queering Bold + textCase UPPER */
   position: relative;
   z-index: 1;
   margin: 0;
@@ -498,10 +516,9 @@ button {
   line-height: 0.9;
   letter-spacing: 0.02em;
   width: 100%;
-  /* Figma textCase: UPPER on all WText headlines */
   text-transform: uppercase;
   white-space: pre-wrap;
-  font-variation-settings: "wght" 700, "wdth" 100;
+  font-variation-settings: var(--queering-bold);
 }
 
 .summary-headline--pink {
@@ -513,17 +530,17 @@ button {
 }
 
 .summary-note {
+  /* Figma: Instrument Serif Regular + textCase UPPER */
   position: relative;
   z-index: 1;
   margin: 0.35rem 0 0;
-  font-family: var(--font-serif);
-  font-style: italic;
+  font-family: var(--font-instrument);
+  font-style: normal;
   font-weight: 400;
   font-size: 25.6px;
   line-height: 1;
   letter-spacing: 0.02em;
   color: var(--pink);
-  /* Figma textCase: UPPER on the 1996 note */
   text-transform: uppercase;
 }
 
@@ -584,6 +601,7 @@ button {
 }
 
 .cta-band__quote {
+  /* Figma: PP Right Serif Bold Italic */
   margin: 0 auto;
   max-width: 64.5rem;
   font-family: var(--font-quote);
@@ -596,11 +614,13 @@ button {
 }
 
 .cta-band__link {
+  /* Figma: Innovator Grotesk Medium Italic */
   display: inline-flex;
   align-items: center;
   gap: 0.55rem;
   margin-top: clamp(1.5rem, 3vw, 2.35rem);
   font-family: var(--font-sans);
+  font-style: italic;
   font-weight: 500;
   font-size: 19.2px;
   line-height: 23.04px;
@@ -645,11 +665,12 @@ button {
 }
 
 .schemes__hint {
+  /* Figma: Innovator Grotesk Regular Italic */
   display: block;
   margin: 0;
   font-family: var(--font-sans);
   font-style: italic;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 14.4px;
   line-height: 17.28px;
   text-transform: none;
@@ -701,16 +722,20 @@ button {
 }
 
 .compare__title {
+  /* Figma scheme name: Innovator Grotesk Bold */
   display: block;
   margin-bottom: 0.55rem;
   font-family: var(--font-sans);
-  font-weight: 600;
+  font-weight: 700;
+  font-style: normal;
 }
 
 .compare__detail {
+  /* Figma detail line: Innovator Grotesk Regular */
   display: block;
   font-family: var(--font-sans);
   font-weight: 400;
+  font-style: normal;
 }
 
 .compare__answer strong {
@@ -784,15 +809,16 @@ button {
 }
 
 .page-hero__title {
+  /* Figma: Queering Medium Expanded */
   margin: 0 auto 1.25rem;
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 475;
   font-size: 57.6px;
   line-height: 1.05;
   letter-spacing: 0;
   max-width: 54rem;
   text-transform: none;
-  font-variation-settings: "wght" 500, "wdth" 150;
+  font-variation-settings: var(--queering-medium-expanded);
 }
 
 .page-hero__lede {
@@ -836,6 +862,7 @@ button {
 }
 
 .lived-hero__names {
+  /* Figma: PP Right Serif Bold Italic + TITLE */
   margin: 0 0 0.35rem;
   font-family: var(--font-quote);
   font-style: italic;
@@ -850,18 +877,21 @@ button {
 }
 
 .lived-hero__role {
+  /* Figma: Queering Medium (not Expanded) + TITLE */
   margin: 0 0 1.5rem;
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 475;
   font-size: 37.416px;
   line-height: 1.1;
   text-transform: none;
+  font-variation-settings: var(--queering-medium);
 }
 
 .lived-hero__quote {
+  /* Figma: PP Right Serif Medium (roman) */
   margin: 0;
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 500;
   font-size: 17.6px;
   line-height: 1.25;
@@ -897,11 +927,13 @@ button {
 }
 
 .lived-body__col {
+  /* Figma: Innovator Grotesk Regular */
   position: relative;
   font-family: var(--font-sans);
   font-size: 14.4px;
   line-height: 17.28px;
   font-weight: 400;
+  font-style: normal;
   color: #49362e;
   text-transform: none;
   max-width: 428.8px;
@@ -918,9 +950,10 @@ button {
 }
 
 .lived-stage {
+  /* Figma: PP Right Serif Medium (roman) */
   margin: 1.35rem 0 0.65rem;
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
   font-weight: 500;
   font-size: 17.6px;
   line-height: 1.15;
@@ -931,17 +964,19 @@ button {
 }
 
 .lived-watermark {
+  /* Figma: Queering Medium Expanded */
   position: absolute;
   left: -0.2rem;
   top: 0.5rem;
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 475;
   font-size: 243.2px;
   line-height: 0.85;
   color: rgba(248, 20, 149, 0.08);
   pointer-events: none;
   z-index: 0;
   user-select: none;
+  font-variation-settings: var(--queering-medium-expanded);
 }
 
 .lived-watermark--right {
@@ -955,9 +990,11 @@ button {
 }
 
 .lived-pullquote {
+  /* Figma: PP Right Serif Medium (roman) */
   margin: 1.5rem 0 0;
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
+  font-weight: 500;
   font-size: 20.232px;
   line-height: 1.25;
   color: #ec168f;
@@ -965,29 +1002,35 @@ button {
 }
 
 .lived-pullquote cite {
+  /* Figma: Innovator Grotesk Regular */
   display: block;
   margin-top: 0.75rem;
   font-family: var(--font-sans);
   font-style: normal;
+  font-weight: 400;
   font-size: 14.704px;
   text-align: right;
   text-transform: none;
 }
 
 .lived-inline-quote {
+  /* Figma: PP Right Serif Medium (roman) */
   font-family: var(--font-serif);
-  font-style: italic;
+  font-style: normal;
+  font-weight: 500;
   color: #ec168f !important;
 }
 
 .lived-echo {
+  /* Figma: Queering Medium Expanded */
   margin-top: 2rem;
   font-family: var(--font-display);
-  font-weight: 600;
+  font-weight: 475;
   font-size: 104.8px;
   line-height: 1.15;
   color: rgba(248, 20, 149, 0.35);
   text-transform: none;
+  font-variation-settings: var(--queering-medium-expanded);
 }
 
 .lived-echo p {
@@ -995,12 +1038,13 @@ button {
 }
 
 .lived-bridge {
+  /* Figma: Innovator Grotesk Light Italic */
   margin: 2.75rem 0 0;
   text-align: center;
+  font-family: var(--font-sans);
   font-style: italic;
-  font-weight: 400;
-  font-size: 14.4px;
   font-weight: 300;
+  font-size: 14.4px;
   color: #49362e;
   text-transform: none;
 }
@@ -1071,11 +1115,13 @@ button {
 }
 
 .resource__body {
+  /* Figma: Innovator Grotesk Bold (name + blurb share one Bold text node) */
   margin: 0;
   font-family: var(--font-sans);
   font-size: 14.4px;
   line-height: 17.28px;
   font-weight: 700;
+  font-style: normal;
   color: var(--brown);
   text-transform: none;
   white-space: pre-line;
@@ -1123,17 +1169,21 @@ button {
 }
 
 .reading-card__title {
+  /* Figma: Innovator Grotesk Regular Italic */
   margin: 0 0 0.4rem;
   font-family: var(--font-sans);
-  font-weight: 500;
+  font-style: italic;
+  font-weight: 400;
   font-size: 12px;
   line-height: 1.25;
-  font-weight: 400;
   text-transform: none;
 }
 
 .reading-card__cite {
+  /* Figma: Innovator Grotesk Regular Italic (same text run) */
   margin: 0;
+  font-family: var(--font-sans);
+  font-style: italic;
   font-size: 12px;
   line-height: 1.25;
   font-weight: 400;
