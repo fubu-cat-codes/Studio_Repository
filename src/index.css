@@ -871,8 +871,8 @@ button {
 .lived-hero {
   background: var(--pink);
   color: var(--white);
-  /* Entire pink section × 0.8 */
-  padding: clamp(2rem, 4vw, 3.6rem) clamp(1rem, 4vw, 6rem);
+  /* Entire pink section × 0.8; +20px total height (10px top/bottom) */
+  padding: calc(clamp(2rem, 4vw, 3.6rem) + 10px) clamp(1rem, 4vw, 6rem);
 }
 
 .lived-hero__inner {
