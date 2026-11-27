@@ -897,8 +897,8 @@ button {
 }
 
 .lived-hero--cally .lived-hero__photo {
-  /* Shift source photo right within the crop by 40px */
-  object-position: calc(50% - 40px) center;
+  /* Was 50% - 40px; shift left 80px → 50% + 40px */
+  object-position: calc(50% + 40px) center;
 }
 
 .lived-hero--cameron .lived-hero__photo {
