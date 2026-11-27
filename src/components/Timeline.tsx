@@ -159,13 +159,15 @@ function TimelineItem({
 
 export function Timeline() {
   return (
-    <>
-      <p className="timeline-hint">Scroll over the text to see it summarised</p>
-      <section className="timeline" aria-label="Policy timeline">
-        {timeline.map((entry, index) => (
-          <TimelineItem key={entry.id} entry={entry} index={index} />
-        ))}
-      </section>
-    </>
+    <section className="timeline" aria-label="Policy timeline">
+      <p className="timeline-hint">
+        <span className="timeline-hint__text">
+          Scroll over the text to see it summarised
+        </span>
+      </p>
+      {timeline.map((entry, index) => (
+        <TimelineItem key={entry.id} entry={entry} index={index} />
+      ))}
+    </section>
   );
 }

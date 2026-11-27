@@ -278,21 +278,6 @@ button {
   animation: bob 1.8s ease-in-out infinite;
 }
 
-.timeline-hint {
-  /* Figma: Innovator Grotesk Regular Italic */
-  width: min(100%, var(--page-max));
-  margin: 0 auto;
-  padding: 0.35rem clamp(1rem, 4.5vw, 9.75rem) 0.15rem;
-  text-align: right;
-  font-family: var(--font-sans);
-  font-size: 12.96px;
-  font-weight: 400;
-  font-style: italic;
-  color: var(--brown);
-  opacity: 0.9;
-  text-transform: none;
-}
-
 /* ---------- Timeline ---------- */
 .timeline {
   width: min(100%, var(--page-max));
@@ -302,6 +287,7 @@ button {
   position: relative;
 }
 
+.timeline-hint,
 .timeline__item {
   /* [hover summary] [year/tags + line] [body] — Figma WText */
   display: grid;
@@ -311,6 +297,29 @@ button {
     minmax(0, 0.95fr);
   gap: clamp(0.75rem, 2vw, 1.75rem);
   align-items: start;
+}
+
+.timeline-hint {
+  /* Figma: Innovator Grotesk Regular Italic — left edge matches body titles */
+  margin: 0;
+  padding: 0.35rem 0 0.15rem;
+  font-family: var(--font-sans);
+  font-size: 12.96px;
+  font-weight: 400;
+  font-style: italic;
+  color: var(--brown);
+  opacity: 0.9;
+  text-transform: none;
+}
+
+.timeline-hint__text {
+  grid-column: 3;
+  justify-self: start;
+  position: relative;
+  left: -15px; /* match .timeline__body nudge */
+}
+
+.timeline__item {
   padding: 1.15rem 0 1.85rem;
   position: relative;
   opacity: 0;
