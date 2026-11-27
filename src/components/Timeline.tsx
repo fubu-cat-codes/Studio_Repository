@@ -60,8 +60,9 @@ function TimelineItem({
         </div>
       </div>
 
-      <div
+        <div
         className="timeline__body"
+        style={{ maxWidth: entry.bodyWidth }}
         tabIndex={0}
         role="button"
         aria-expanded={active}

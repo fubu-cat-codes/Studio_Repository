@@ -5,8 +5,10 @@ export type TimelineEntry = {
   year: string | null;
   tags: { label: string; accent: TimelineAccent }[];
   title: string;
+  /** Exact Figma body copy; paragraphs split on blank lines from the text node */
   paragraphs: string[];
-  /** phrases to underline in default body, matched in order across joined text */
+  /** Exact Figma text-box width (px at 1512 artboard) */
+  bodyWidth: number;
   underlines: { text: string; accent: TimelineAccent }[];
   summary: {
     headline: string;
@@ -22,6 +24,7 @@ export const timeline: TimelineEntry[] = [
     year: "1938",
     tags: [{ label: "Basic Rights", accent: "pink" }],
     title: "Section 377A Introduced",
+    bodyWidth: 511,
     paragraphs: [
       "Introduced under British colonial rule, Section 377A criminalised acts of “gross indecency” between men, including consensual same-sex relations.",
       "For decades, the law reinforced a climate of fear, stigma and silence for queer individuals.",
@@ -41,6 +44,7 @@ export const timeline: TimelineEntry[] = [
     year: "1961",
     tags: [{ label: "Marriage", accent: "pink" }],
     title: "Women's Charter: Section 12(1) Enacted",
+    bodyWidth: 576,
     paragraphs: [
       "The Women’s Charter established Singapore’s framework for civil marriage.",
       "Section 12(1) states that marriages between persons who are not respectively male and female are void. This applies to marriages solemnised both in Singapore and overseas.",
@@ -62,13 +66,14 @@ export const timeline: TimelineEntry[] = [
     year: "1996",
     tags: [{ label: "Marriage", accent: "blue" }],
     title: "Women's Charter: Section 12(2-3) Amended",
+    bodyWidth: 584,
     paragraphs: [
       "In 1991, the High Court invalidated a marriage between a transgender man and a cisgender woman, creating barriers for transgender individuals seeking to marry in accordance with their gender identity.",
-      "Following this ruling, the Women's Charter through Section 12(2) and 12(3) was amended in 1996 to allow post-operative transgender individuals to marry in accordance with their legally recognised sex.",
+      "Following this ruling, the Women's Charter through\u00a0Section 12(2) and 12(3) was amended in 1996 to allow post-operative transgender individuals to marry in accordance with their legally recognised sex.",
     ],
     underlines: [
       {
-        text: "allow post-operative transgender individuals to marry in accordance with their legally recognised sex",
+        text: "allow post-operative transgender individuals to marry in accordance with their legally recognised sex.",
         accent: "blue",
       },
     ],
@@ -83,6 +88,7 @@ export const timeline: TimelineEntry[] = [
     year: "2022",
     tags: [{ label: "Adoption", accent: "pink" }],
     title: "Adoption of Children Act: Section 4 Passed",
+    bodyWidth: 584,
     paragraphs: [
       "Passed in 2022, the Adoption of Children Act restricts joint adoption applications under Section 4 to couples whose marriages are legally recognised in Singapore.",
       "This excludes queer couples from adopting children jointly.",
@@ -104,6 +110,7 @@ export const timeline: TimelineEntry[] = [
       { label: "Family", accent: "pink" },
     ],
     title: "Constitution of the Republic of Singapore: Article 156 Introduced",
+    bodyWidth: 596,
     paragraphs: [
       "Introduced alongside the repeal of Section 377A, Article 156 of the Constitution protects the Government’s ability to define and promote marriage as a union between a man and a woman.",
       "It also shields marriage-related laws and government policies based on this definition from constitutional challenges, including those concerning housing, adoption and other areas of public life.",
@@ -129,11 +136,12 @@ export const timeline: TimelineEntry[] = [
     year: "2023",
     tags: [{ label: "Basic Rights", accent: "blue" }],
     title: "Section 377A Repealed",
+    bodyWidth: 551,
     paragraphs: [
       "The Repeal 377A Campaign was launched in 2007, gathering 8,120 signatures in an open letter to the Prime Minister.",
-      "After five constitutional challenges were filed against Section 377A between 2010 and 2019, then-Prime Minister Lee Hsien Loong announced its repeal in 2022. It officially took effect on 3 January 2023.",
+      "After five constitutional challenges were filed against Section 377A between 2010 and 2019, then-Prime Minister Lee Hsien Loong announced its repeal in 2022. It officially took effect on January 2023.",
     ],
-    underlines: [{ text: "3 January 2023", accent: "blue" }],
+    underlines: [{ text: "repeal in 2022.", accent: "blue" }],
     summary: {
       headline: "relations BETWEEN      GAY MEN NOW LEGAL",
       accent: "blue",
@@ -148,13 +156,14 @@ export const timeline: TimelineEntry[] = [
     year: null,
     tags: [{ label: "Parenthood", accent: "pink" }],
     title: "Healthcare Services Regulations: \nRegulation 31 Implemented",
+    bodyWidth: 596,
     paragraphs: [
       "Introduced in 2023, the Healthcare Services (Assisted Reproduction Service) Regulations established the regulatory framework for assisted reproduction services. Elective egg freezing became available to women aged 21 to below 38 from July that year.",
       "However, only legally married couples can use the frozen eggs for procreation, excluding queer couples from accessing this pathway to parenthood.",
     ],
     underlines: [
       {
-        text: "only legally married couples can use the frozen eggs for procreation",
+        text: "only legally married couples can use the frozen eggs",
         accent: "pink",
       },
     ],

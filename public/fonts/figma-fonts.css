@@ -1,0 +1,317 @@
+/* Exact Figma families — self-hosted from licensed source files */
+
+/* ——— Queering (OFL / free — Adam Naccarato) ——— */
+@font-face {
+  font-family: "Queering";
+  src: url("/fonts/figma/QueeringVF.woff2") format("woff2"),
+       url("/fonts/figma/QueeringVF.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ——— Innovator Grotesk ——— */
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Thin.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-ThinItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-ExtraLight.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-ExtraLightItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-RegularItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-SemiBoldItalic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-ExtraBoldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Black.woff2") format("woff2"),
+       url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Innovator Grotesk";
+  src: url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-BlackItalic.woff2") format("woff2"),
+       url("/fonts/figma/innovator-grotesk/InnovatorGrotesk-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* ——— PP Right Grotesk (standard widths used as optional family) ——— */
+@font-face {
+  font-family: "PP Right Grotesk";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Width / optical variants — dedicated family names so CSS can target them */
+@font-face {
+  font-family: "PP Right Grotesk Compact";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-CompactBlack.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Compact";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-CompactDark.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Compact";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-CompactFineItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Narrow";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-NarrowLight.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Spatial";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-SpatialFine.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Spatial";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-SpatialBlack.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Spatial";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-SpatialBlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Tall";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-TallFine.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Tall";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-TallRegular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Tight";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-TightMedium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Wide";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-WideMedium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Wide";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-WideMediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Wide";
+  src: url("/fonts/figma/pp-right-grotesk/PPRightGrotesk-WideBlack.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ——— PP Right Grotesk Text ——— */
+@font-face {
+  font-family: "PP Right Grotesk Text";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-RegularItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text Compact";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-CompactMedium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text Compact";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-CompactMediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text Spatial";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-SpatialLight.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text Spatial";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-SpatialLightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text Wide";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-WideBold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PP Right Grotesk Text Wide";
+  src: url("/fonts/figma/pp-right-grotesk-text/PPRightGroteskText-WideBoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* PP Right Serif (Figma: Medium + Bold Italic) — awaiting upload of those .otf files */
