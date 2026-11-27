@@ -506,9 +506,9 @@ button {
 }
 
 .summary-headline {
-  /* Figma: Queering Bold + textCase UPPER */
+  /* Figma: Queering Bold + textCase UPPER — painted above scraps */
   position: relative;
-  z-index: 1;
+  z-index: 3;
   margin: 0;
   font-family: var(--font-display);
   font-weight: 700;
@@ -532,7 +532,7 @@ button {
 .summary-note {
   /* Figma: Instrument Serif Regular + textCase UPPER */
   position: relative;
-  z-index: 1;
+  z-index: 3;
   margin: 0.35rem 0 0;
   font-family: var(--font-instrument);
   font-style: normal;
@@ -545,20 +545,21 @@ button {
 }
 
 .summary-scraps {
-  /* Anchor to headline box origin so left/top match Figma text→image offsets */
+  /* Behind headline (Figma node order: images then text) */
   position: absolute;
   left: 0;
   top: 0;
   width: 100%;
   height: 100%;
   pointer-events: none;
-  z-index: 2;
+  z-index: 1;
 }
 
 .summary-scrap {
   position: absolute;
   display: block;
-  object-fit: cover;
+  /* Figma image scaleMode: STRETCH */
+  object-fit: fill;
   object-position: center;
   opacity: 0;
   transition: opacity 0.35s ease 0.06s;
