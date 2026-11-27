@@ -897,6 +897,10 @@ button {
   filter: grayscale(1) contrast(0.94) brightness(1.1);
 }
 
+.lived-hero--cally .lived-hero__copy {
+  text-align: center;
+}
+
 .lived-hero__names {
   /* Figma: PP Right Serif Bold Italic + TITLE */
   margin: 0 0 0.35rem;
@@ -933,6 +937,10 @@ button {
   line-height: 1.25;
   max-width: 35rem;
   text-transform: none;
+}
+
+.lived-hero--cally .lived-hero__quote {
+  margin-inline: auto;
 }
 
 .lived-hero--cameron .lived-hero__quote {
