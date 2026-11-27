@@ -990,7 +990,7 @@ button {
 
 .lived-body--cally .lived-body__grid {
   position: relative;
-  left: 45px;
+  left: 245px; /* 45px + 200px */
 }
 
 .lived-body__col {
