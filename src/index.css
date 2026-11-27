@@ -200,9 +200,9 @@ button {
   display: grid;
   grid-template-columns: minmax(0, 454.4px) minmax(0, 441.6px);
   justify-content: center;
-  gap: calc(2rem + 20px);
+  gap: calc(2rem + 30px);
   align-items: start;
-  max-width: calc(937.6px + 20px);
+  max-width: calc(937.6px + 30px);
   margin-inline: auto;
 }
 
