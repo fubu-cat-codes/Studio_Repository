@@ -318,14 +318,15 @@
 @font-face {
   font-family: "PP Right Serif";
   src: url("/fonts/figma/pp-right-serif/PPRightSerif-Medium.otf") format("opentype");
-  font-weight: 500;
+  font-weight: 400 500;
   font-style: normal;
   font-display: swap;
 }
+/* Figma only ships Bold Italic for italic serif — cover all italic weights */
 @font-face {
   font-family: "PP Right Serif";
   src: url("/fonts/figma/pp-right-serif/PPRightSerif-BoldItalic.otf") format("opentype");
-  font-weight: 700;
+  font-weight: 400 700;
   font-style: italic;
   font-display: swap;
 }
