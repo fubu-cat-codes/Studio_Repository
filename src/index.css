@@ -904,8 +904,8 @@ button {
 .lived-hero--cameron .lived-hero__photo {
   /* Figma: exposure 0.15, contrast -0.06, saturation -1, highlights 0.38, shadows 0.75 */
   filter: grayscale(1) contrast(0.94) brightness(1.1);
-  /* Shift source photo right within the crop by 30px */
-  object-position: calc(50% - 30px) center;
+  /* Was 50% - 30px; shift left 15px → 50% - 15px */
+  object-position: calc(50% - 15px) center;
 }
 
 .lived-hero--cally .lived-hero__copy,
