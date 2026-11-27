@@ -98,7 +98,7 @@ button {
 }
 
 .nav__link:hover,
-.nav__link[aria-current="page"] {
+.nav__link.is-active {
   opacity: 0.92;
   text-decoration: underline;
   text-underline-offset: 0.28em;
@@ -676,3 +676,324 @@ button {
 }
 
 /* Desktop-only: designed against the 1512px Figma Home frame. */
+
+/* ---------- Shared page hero ---------- */
+.page-hero {
+  background: var(--pink);
+  color: var(--white);
+  padding: clamp(3.5rem, 7vw, 6.5rem) clamp(1.5rem, 6vw, 8rem) clamp(2.5rem, 5vw, 4rem);
+  text-align: center;
+}
+
+.page-hero--tall {
+  padding-bottom: clamp(2rem, 4vw, 3rem);
+}
+
+.page-hero__title {
+  margin: 0 auto 1.25rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  max-width: 54rem;
+}
+
+.page-hero__lede {
+  margin: 0 auto;
+  max-width: 60.5rem;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  font-size: 1.125rem;
+  line-height: 1.2;
+}
+
+/* ---------- Lived Experiences ---------- */
+.lived-hero {
+  background: var(--pink);
+  color: var(--white);
+  padding: clamp(2.5rem, 5vw, 4.5rem) clamp(1.25rem, 5vw, 7.5rem);
+}
+
+.lived-hero__inner {
+  width: min(100%, 76rem);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(16rem, 31.5rem) minmax(0, 1fr);
+  gap: clamp(1.75rem, 4vw, 4rem);
+  align-items: center;
+}
+
+.lived-hero__photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 503 / 625;
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.05);
+  outline: 2px solid rgba(255, 255, 255, 0.85);
+  outline-offset: -2px;
+}
+
+.lived-hero__names {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-quote);
+  font-style: italic;
+  font-weight: 700;
+  font-size: clamp(2.75rem, 5vw, 5rem);
+  line-height: 1.05;
+}
+
+.lived-hero__role {
+  margin: 0 0 1.5rem;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: clamp(1.5rem, 3vw, 2.9rem);
+  line-height: 1.1;
+}
+
+.lived-hero__quote {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.1rem, 1.5vw, 1.375rem);
+  line-height: 1.25;
+  max-width: 35rem;
+}
+
+.lived-hero__attr {
+  margin: 0.85rem 0 0;
+  font-size: 1.125rem;
+  font-weight: 400;
+}
+
+.lived-body {
+  width: min(100%, var(--page-max));
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 5rem) clamp(1rem, 4.5vw, 9.75rem) 2.5rem;
+  position: relative;
+}
+
+.lived-body__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(1.75rem, 4vw, 3.5rem);
+  align-items: start;
+}
+
+.lived-body__col {
+  position: relative;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  color: #49362e;
+}
+
+.lived-body__col p {
+  margin: 0 0 1.1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.lived-stage {
+  margin: 1.35rem 0 0.65rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.375rem;
+  color: #49362e;
+  position: relative;
+  z-index: 1;
+}
+
+.lived-watermark {
+  position: absolute;
+  left: -0.2rem;
+  top: 0.5rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(6rem, 12vw, 10rem);
+  line-height: 0.85;
+  color: rgba(248, 20, 149, 0.08);
+  pointer-events: none;
+  z-index: 0;
+  user-select: none;
+}
+
+.lived-watermark--right {
+  left: auto;
+  right: 0;
+}
+
+.lived-footnote {
+  font-size: 0.6875rem !important;
+  margin-top: 1.25rem !important;
+}
+
+.lived-pullquote {
+  margin: 1.5rem 0 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.15rem, 1.6vw, 1.58rem);
+  line-height: 1.25;
+  color: #ec168f;
+}
+
+.lived-pullquote cite {
+  display: block;
+  margin-top: 0.75rem;
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 1.15rem;
+  text-align: right;
+}
+
+.lived-inline-quote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: #ec168f !important;
+}
+
+.lived-echo {
+  margin-top: 2rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  line-height: 1.15;
+  color: rgba(248, 20, 149, 0.35);
+}
+
+.lived-echo p {
+  margin: 0.35rem 0;
+}
+
+.lived-bridge {
+  margin: 2.75rem 0 0;
+  text-align: center;
+  font-style: italic;
+  font-weight: 400;
+  font-size: 1.125rem;
+  color: #49362e;
+}
+
+.lived-bridge--cta a {
+  color: #49362e;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  background-size: 100% 1.5px;
+  transition: color 0.2s ease;
+}
+
+.lived-bridge--cta a:hover {
+  color: var(--pink);
+}
+
+/* ---------- Community ---------- */
+.community__list {
+  width: min(100%, var(--page-max));
+  margin: 0 auto;
+  padding: clamp(2.5rem, 5vw, 4rem) clamp(1rem, 4.5vw, 9.75rem) 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.5rem, 5vw, 4rem);
+}
+
+.resource {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(14rem, 24rem);
+  gap: clamp(1.5rem, 3vw, 3rem);
+  align-items: start;
+}
+
+.resource__heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+.resource__name {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--brown);
+}
+
+.resource__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.tag--sm {
+  min-height: 1.55rem;
+  padding: 0.15rem 0.65rem;
+  font-size: 1rem;
+}
+
+.resource__body {
+  margin: 0;
+  font-size: 1.125rem;
+  line-height: 1.2;
+  font-weight: 400;
+  color: var(--brown);
+}
+
+.resource__image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* ---------- Readings ---------- */
+.readings {
+  background: var(--pink);
+  min-height: calc(100vh - var(--nav-h));
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.readings .page-hero {
+  padding-bottom: 1.5rem;
+}
+
+.readings__grid {
+  width: min(100%, 78rem);
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 5vw, 5rem);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(2rem, 4vw, 3.5rem) clamp(1.5rem, 3vw, 3rem);
+}
+
+.reading-card {
+  color: var(--white);
+  text-align: center;
+}
+
+.reading-card__cover {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4.4;
+  object-fit: cover;
+  object-position: top center;
+  margin: 0 auto 1rem;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.reading-card__title {
+  margin: 0 0 0.4rem;
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  line-height: 1.25;
+}
+
+.reading-card__cite {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.25;
+  font-weight: 400;
+  opacity: 0.95;
+}
