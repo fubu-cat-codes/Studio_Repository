@@ -399,7 +399,7 @@ button {
 }
 
 .timeline__item:nth-last-child(2) .timeline__meta::after {
-  height: calc(7.5rem - 10px);
+  height: calc(7.5rem - 30px); /* shorten end by 20px more */
 }
 
 .timeline__year {
