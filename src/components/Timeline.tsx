@@ -116,9 +116,22 @@ function TimelineItem({
             <p className="summary-note">{entry.summary.note}</p>
           ) : null}
           {entry.summary.images?.length ? (
-            <div className="summary-scraps">
-              {entry.summary.images.map((src) => (
-                <img key={src} src={src} alt="" />
+            <div className="summary-scraps" aria-hidden="true">
+              {entry.summary.images.map((img) => (
+                <img
+                  key={img.src}
+                  src={img.src}
+                  alt=""
+                  width={img.width}
+                  height={img.height}
+                  className={`summary-scrap summary-scrap--${img.treatment}`}
+                  style={{
+                    width: img.width,
+                    height: img.height,
+                    ...(img.left != null ? { left: img.left } : null),
+                    ...(img.top != null ? { top: img.top } : null),
+                  }}
+                />
               ))}
             </div>
           ) : null}

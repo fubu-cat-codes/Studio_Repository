@@ -1,5 +1,17 @@
 export type TimelineAccent = "pink" | "blue";
 
+/** Hover scrap photo — sizes/filters match Figma WText variants */
+export type TimelineScrap = {
+  src: string;
+  width: number;
+  height: number;
+  /** CSS class for Figma image filters */
+  treatment: "none" | "mono" | "mono-contrast" | "repeal-a" | "repeal-b";
+  /** Optional absolute offset within the summary scrap stage (Figma px) */
+  left?: number;
+  top?: number;
+};
+
 export type TimelineEntry = {
   id: string;
   year: string | null;
@@ -14,7 +26,7 @@ export type TimelineEntry = {
     headline: string;
     accent: TimelineAccent;
     note?: string;
-    images?: string[];
+    images?: TimelineScrap[];
   };
 };
 
@@ -36,7 +48,16 @@ export const timeline: TimelineEntry[] = [
     summary: {
       headline: "consensual relations between gay men are illegal",
       accent: "pink",
-      images: ["/assets/timeline/1938-scrap.jpg"],
+      images: [
+        {
+          src: "/assets/timeline/1938-scrap.png",
+          width: 193,
+          height: 88,
+          treatment: "none",
+          left: 367,
+          top: 11,
+        },
+      ],
     },
   },
   {
@@ -58,7 +79,24 @@ export const timeline: TimelineEntry[] = [
     summary: {
       headline: "marriage between same-sex couples are void",
       accent: "pink",
-      images: ["/assets/timeline/1961-a.jpg", "/assets/timeline/1961-b.jpg"],
+      images: [
+        {
+          src: "/assets/timeline/1961-a.png",
+          width: 123,
+          height: 69,
+          treatment: "mono",
+          left: 33,
+          top: 169,
+        },
+        {
+          src: "/assets/timeline/1961-b.png",
+          width: 123,
+          height: 69,
+          treatment: "mono",
+          left: 445,
+          top: 169,
+        },
+      ],
     },
   },
   {
@@ -128,7 +166,16 @@ export const timeline: TimelineEntry[] = [
     summary: {
       headline: "reinforces the state’s narrow definition of family",
       accent: "pink",
-      images: ["/assets/timeline/156-scrap.jpg"],
+      images: [
+        {
+          src: "/assets/timeline/156-scrap.png",
+          width: 160,
+          height: 91,
+          treatment: "mono-contrast",
+          left: 417,
+          top: 41,
+        },
+      ],
     },
   },
   {
@@ -146,8 +193,22 @@ export const timeline: TimelineEntry[] = [
       headline: "relations BETWEEN      GAY MEN NOW LEGAL",
       accent: "blue",
       images: [
-        "/assets/timeline/2022-repeal-a.jpg",
-        "/assets/timeline/2022-repeal-b.jpg",
+        {
+          src: "/assets/timeline/2022-repeal-a.png",
+          width: 152,
+          height: 81,
+          treatment: "repeal-a",
+          left: 59,
+          top: -62,
+        },
+        {
+          src: "/assets/timeline/2022-repeal-b.png",
+          width: 170,
+          height: 90,
+          treatment: "repeal-b",
+          left: 423,
+          top: 152,
+        },
       ],
     },
   },
