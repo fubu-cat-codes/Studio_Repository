@@ -1155,6 +1155,11 @@ button {
 }
 
 /* ---------- Community ---------- */
+.community .page-hero {
+  position: relative;
+  top: -20px;
+}
+
 .community .page-hero__lede {
   /* Between shortened 42rem and original 60.5rem */
   max-width: 51rem;
