@@ -260,6 +260,7 @@ button {
 .mark {
   background-color: rgba(31, 176, 254, 0.85);
   background-image: none;
+  color: var(--white);
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
   padding: 0.05em 0.08em;
