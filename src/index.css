@@ -236,8 +236,8 @@ button {
 }
 
 .intro__col p:not(.intro__footnote) > sup {
-  /* Inline citation after “adoption” — 20% smaller than prior 5.6px face */
-  font-size: 4.48px;
+  /* Inline citation after “adoption” — prior size × 1.1 */
+  font-size: 4.93px;
   font-weight: 600;
   line-height: 0;
 }
