@@ -1116,12 +1116,12 @@ button {
 }
 
 .resource__body {
-  /* Figma: Innovator Grotesk Bold (name + blurb share one Bold text node) */
+  /* Innovator Grotesk Regular — body separate from bold resource name */
   margin: 0;
   font-family: var(--font-sans);
   font-size: 14.4px;
   line-height: 17.28px;
-  font-weight: 700;
+  font-weight: 400;
   font-style: normal;
   color: var(--brown);
   text-transform: none;
