@@ -389,7 +389,11 @@ button {
   pointer-events: none;
 }
 
-.timeline__item:last-child .timeline__meta::after,
+/* Stop the axis at Parenthood — no line below the final tag */
+.timeline__item:last-child .timeline__meta::after {
+  display: none;
+}
+
 .timeline__item:nth-last-child(2) .timeline__meta::after {
   height: 7.5rem;
 }
