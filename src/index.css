@@ -988,6 +988,11 @@ button {
   max-width: 980.8px;
 }
 
+.lived-body--cally .lived-body__grid {
+  position: relative;
+  left: 45px;
+}
+
 .lived-body__col {
   /* Figma: Innovator Grotesk Regular */
   position: relative;
