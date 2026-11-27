@@ -318,6 +318,10 @@ button {
   transform: translateY(0);
 }
 
+.timeline__item--nudge-down.is-inview {
+  transform: translateY(5px);
+}
+
 .timeline__summary-rail {
   position: relative;
   min-height: 1px;

@@ -43,7 +43,7 @@ function TimelineItem({
       ref={ref}
       className={`timeline__item${active ? " is-active" : ""}${
         inView ? " is-inview" : ""
-      }`}
+      }${entry.id === "2022-adoption" ? " timeline__item--nudge-down" : ""}`}
       style={{ transitionDelay: `${Math.min(index, 5) * 60}ms` }}
       onMouseEnter={() => setActive(true)}
       onMouseLeave={() => setActive(false)}
