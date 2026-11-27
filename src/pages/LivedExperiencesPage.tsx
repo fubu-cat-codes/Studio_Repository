@@ -134,7 +134,10 @@ export function LivedExperiencesPage() {
       </section>
 
       <Reveal>
-        <section className="lived-body" aria-label="Cameron and Andre story">
+        <section
+          className="lived-body lived-body--cameron"
+          aria-label="Cameron and Andre story"
+        >
           <div className="lived-body__grid">
             <div className="lived-body__col">
               <span className="lived-watermark" aria-hidden="true">

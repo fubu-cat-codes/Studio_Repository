@@ -988,9 +988,10 @@ button {
   max-width: 980.8px;
 }
 
-.lived-body--cally .lived-body__grid {
+.lived-body--cally .lived-body__grid,
+.lived-body--cameron .lived-body__grid {
   position: relative;
-  left: 195px; /* was 245px; −50px */
+  left: 195px;
 }
 
 .lived-body__col {
