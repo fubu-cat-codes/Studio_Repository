@@ -198,11 +198,12 @@ button {
 
 .intro__grid {
   display: grid;
-  grid-template-columns: 568px 552px;
-  justify-content: space-between;
+  grid-template-columns: minmax(0, 454.4px) minmax(0, 441.6px);
+  justify-content: center;
   gap: 2rem;
   align-items: start;
   max-width: 937.6px;
+  margin-inline: auto;
 }
 
 .intro__col {
