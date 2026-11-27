@@ -343,19 +343,21 @@ button {
 .timeline__meta {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: center;
   gap: 0.55rem;
   padding-top: 0.1rem;
   position: relative;
   z-index: 3;
   /* Nudge axis + body left; hover rail stays put */
   left: -15px;
+  text-align: center;
 }
 
 .timeline__meta::after {
   content: "";
   position: absolute;
-  right: 2.6rem;
+  left: 50%;
+  transform: translateX(-50%);
   top: calc(100% + 0.25rem);
   width: 1.2px;
   height: 11rem;
@@ -407,7 +409,7 @@ button {
 .tag-stack {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: center;
   gap: 0.45rem;
 }
 
