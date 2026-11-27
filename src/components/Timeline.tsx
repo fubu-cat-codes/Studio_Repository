@@ -45,7 +45,49 @@ function TimelineItem({
         inView ? " is-inview" : ""
       }`}
       style={{ transitionDelay: `${Math.min(index, 5) * 60}ms` }}
+      onMouseEnter={() => setActive(true)}
+      onMouseLeave={() => setActive(false)}
     >
+      {/* Hover summary sits LEFT of the timeline axis (Figma WText) */}
+      <div
+        className="timeline__summary-rail"
+        aria-hidden={!active}
+      >
+        <div
+          className="summary-stage"
+          style={{ width: entry.summary.headlineWidth }}
+        >
+          {entry.summary.images?.length ? (
+            <div className="summary-scraps" aria-hidden="true">
+              {entry.summary.images.map((img) => (
+                <img
+                  key={img.src}
+                  src={img.src}
+                  alt=""
+                  width={img.width}
+                  height={img.height}
+                  className={`summary-scrap summary-scrap--${img.treatment}`}
+                  style={{
+                    width: img.width,
+                    height: img.height,
+                    left: img.left ?? 0,
+                    top: img.top ?? 0,
+                  }}
+                />
+              ))}
+            </div>
+          ) : null}
+          <p
+            className={`summary-headline summary-headline--${entry.summary.accent}`}
+          >
+            {entry.summary.headline}
+          </p>
+          {entry.summary.note ? (
+            <p className="summary-note">{entry.summary.note}</p>
+          ) : null}
+        </div>
+      </div>
+
       <div className="timeline__meta">
         {entry.year ? <p className="timeline__year">{entry.year}</p> : null}
         <div className={entry.tags.length > 1 ? "tag-stack" : undefined}>
@@ -60,87 +102,35 @@ function TimelineItem({
         </div>
       </div>
 
-        <div
+      <div
         className="timeline__body"
         style={{ maxWidth: entry.bodyWidth }}
         tabIndex={0}
         role="button"
         aria-expanded={active}
         aria-label={`${entry.title}. Hover or focus to see summary.`}
-        onMouseEnter={() => setActive(true)}
-        onMouseLeave={() => setActive(false)}
         onFocus={() => setActive(true)}
         onBlur={() => setActive(false)}
       >
-        <div
-          className="timeline__panel timeline__default"
-          aria-hidden={active}
+        <h3
+          className={`timeline__title${
+            active && entry.summary.accent === "pink"
+              ? " timeline__title--hot"
+              : ""
+          }`}
         >
-          <h3 className="timeline__title">
-            {entry.title.split("\n").map((line, i, arr) => (
-              <span key={i}>
-                {line}
-                {i < arr.length - 1 ? <br /> : null}
-              </span>
-            ))}
-          </h3>
-          {entry.paragraphs.map((p, i) => (
-            <p className="timeline__copy" key={i}>
-              {underlineText(p, entry.underlines)}
-            </p>
+          {entry.title.split("\n").map((line, i, arr) => (
+            <span key={i}>
+              {line}
+              {i < arr.length - 1 ? <br /> : null}
+            </span>
           ))}
-        </div>
-
-        <div
-          className="timeline__panel timeline__summary"
-          aria-hidden={!active}
-        >
-          <p
-            className={`timeline__title${
-              entry.summary.accent === "pink" ? " timeline__title--hot" : ""
-            }`}
-          >
-            {entry.title.split("\n").map((line, i, arr) => (
-              <span key={i}>
-                {line}
-                {i < arr.length - 1 ? <br /> : null}
-              </span>
-            ))}
+        </h3>
+        {entry.paragraphs.map((p, i) => (
+          <p className="timeline__copy" key={i}>
+            {underlineText(p, entry.underlines)}
           </p>
-          <div
-            className="summary-stage"
-            style={{ width: entry.summary.headlineWidth }}
-          >
-            {entry.summary.images?.length ? (
-              <div className="summary-scraps" aria-hidden="true">
-                {entry.summary.images.map((img) => (
-                  <img
-                    key={img.src}
-                    src={img.src}
-                    alt=""
-                    width={img.width}
-                    height={img.height}
-                    className={`summary-scrap summary-scrap--${img.treatment}`}
-                    style={{
-                      width: img.width,
-                      height: img.height,
-                      left: img.left ?? 0,
-                      top: img.top ?? 0,
-                    }}
-                  />
-                ))}
-              </div>
-            ) : null}
-            <p
-              className={`summary-headline summary-headline--${entry.summary.accent}`}
-            >
-              {entry.summary.headline}
-            </p>
-            {entry.summary.note ? (
-              <p className="summary-note">{entry.summary.note}</p>
-            ) : null}
-          </div>
-        </div>
+        ))}
       </div>
     </article>
   );
