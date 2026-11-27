@@ -342,7 +342,7 @@ button {
 }
 
 .timeline__item--nudge-up.is-inview {
-  transform: translateY(-10px);
+  transform: translateY(-20px); /* was -10px; +10px more up */
 }
 
 .timeline__summary-rail {
