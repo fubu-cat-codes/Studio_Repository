@@ -119,8 +119,8 @@ button {
 .hero {
   position: relative;
   width: 100%;
-  /* 40% shorter than prior hero height */
-  min-height: clamp(16.8rem, 36.9vw, 34.875rem);
+  /* Prior short hero × 1.2 */
+  min-height: clamp(20.16rem, 44.28vw, 41.85rem);
   color: var(--white);
   isolation: isolate;
   display: grid;
