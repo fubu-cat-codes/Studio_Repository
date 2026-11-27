@@ -90,10 +90,11 @@ button {
 .nav__link {
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(1rem, 1.7vw, 1.625rem);
-  line-height: 1.02;
+  font-size: 26px;
+  line-height: 26.52px;
   color: var(--white);
-  letter-spacing: 0.01em;
+  letter-spacing: 0;
+  text-transform: none;
   transition: opacity 0.2s ease;
 }
 
@@ -166,10 +167,11 @@ button {
   max-width: 43rem;
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: clamp(0.95rem, 1.35vw, 1.255rem);
-  line-height: 1.2;
+  font-size: 20px;
+  line-height: 24px;
   color: var(--white);
   animation: rise 1s ease 0.18s both;
+  text-transform: none;
 }
 
 /* ---------- Intro ---------- */
@@ -187,10 +189,11 @@ button {
 }
 
 .intro__col {
-  font-size: clamp(1rem, 1.2vw, 1.125rem);
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 21.6px;
   color: var(--brown);
   font-weight: 400;
+  text-transform: none;
 }
 
 .intro__col p {
@@ -199,13 +202,13 @@ button {
 
 .intro__footnote {
   margin-top: 0.95rem !important;
-  font-size: 0.6875rem;
-  line-height: 1.2;
+  font-size: 11px;
+  line-height: 13.2px;
   color: var(--brown);
 }
 
 .intro__footnote sup {
-  font-size: 0.55rem;
+  font-size: 7px;
   font-weight: 600;
   margin-right: 0.15rem;
 }
@@ -235,11 +238,12 @@ button {
   margin: 0 auto;
   padding: 0.35rem clamp(1rem, 4.5vw, 9.75rem) 0.15rem;
   text-align: right;
-  font-size: 1.0125rem;
+  font-size: 16.2px;
   font-weight: 400;
   font-style: italic;
   color: var(--brown);
   opacity: 0.9;
+  text-transform: none;
 }
 
 /* ---------- Timeline ---------- */
@@ -300,10 +304,11 @@ button {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(3rem, 5.8vw, 5.5rem);
-  line-height: 1.15;
-  letter-spacing: 0.02em;
+  font-size: 88px;
+  line-height: 101.2px;
+  letter-spacing: 1.76px;
   color: var(--brown);
+  text-transform: none;
 }
 
 .tag {
@@ -318,9 +323,10 @@ button {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 700;
-  font-size: 1.25rem;
-  line-height: 1.1;
+  font-size: 20px;
+  line-height: 22.85px;
   white-space: nowrap;
+  text-transform: none;
 }
 
 .tag--blue {
@@ -398,10 +404,12 @@ button {
   margin: 0 0 0.65rem;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(1.35rem, 2.2vw, 2.25rem);
-  line-height: 1.15;
-  letter-spacing: 0.02em;
+  font-size: 36px;
+  line-height: 41.4px;
+  letter-spacing: 0.72px;
   color: var(--brown);
+  text-transform: none;
+  white-space: pre-line;
 }
 
 .timeline__title--hot {
@@ -410,11 +418,12 @@ button {
 
 .timeline__copy {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.2;
+  font-size: 16px;
+  line-height: 19.2px;
   font-weight: 500;
   color: var(--brown);
   max-width: 36.5rem;
+  text-transform: none;
 }
 
 .timeline__copy + .timeline__copy {
@@ -444,10 +453,12 @@ button {
   margin: 0.15rem 0 0;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(2rem, 4.4vw, 4.75rem);
-  line-height: 0.98;
-  letter-spacing: -0.01em;
-  max-width: 16ch;
+  font-size: 90px;
+  line-height: 0.95;
+  letter-spacing: 0;
+  max-width: 14ch;
+  text-transform: none;
+  white-space: pre-wrap;
 }
 
 .summary-headline--pink {
@@ -462,8 +473,11 @@ button {
   margin: 0.35rem 0 0;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: clamp(1.05rem, 1.6vw, 1.75rem);
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 1.15;
   color: var(--pink);
+  text-transform: none;
 }
 
 .summary-scraps {
@@ -515,8 +529,9 @@ button {
   font-style: italic;
   font-weight: 700;
   font-optical-sizing: auto;
-  font-size: clamp(1.75rem, 3.4vw, 3.145rem);
-  line-height: 1.14;
+  font-size: 50.33px;
+  line-height: 57.5px;
+  text-transform: none;
 }
 
 .cta-band__link {
@@ -526,9 +541,11 @@ button {
   margin-top: clamp(1.5rem, 3vw, 2.35rem);
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: clamp(1rem, 1.5vw, 1.5rem);
+  font-size: 24px;
+  line-height: 28.8px;
   color: var(--white);
   transition: transform 0.25s ease;
+  text-transform: none;
 }
 
 .cta-band__link span {
@@ -554,9 +571,10 @@ button {
   max-width: 61.7rem;
   padding: 0 clamp(1rem, 4.5vw, 9.75rem);
   text-align: center;
-  font-size: clamp(1rem, 1.2vw, 1.125rem);
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 21.6px;
   color: var(--brown);
+  text-transform: none;
 }
 
 .schemes__hint {
@@ -579,10 +597,11 @@ button {
   color: var(--white);
   font-family: var(--font-sans);
   font-weight: 700;
-  font-size: clamp(0.95rem, 1.15vw, 1.125rem);
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 21.6px;
   text-align: left;
   padding: 1rem clamp(1rem, 4.5vw, 9.75rem);
+  text-transform: none;
 }
 
 .compare thead th:last-child {
@@ -594,9 +613,10 @@ button {
   padding: 1.15rem clamp(1rem, 4.5vw, 9.75rem);
   border-top: 1px solid var(--brown);
   border-bottom: 1px solid var(--brown);
-  font-size: clamp(0.95rem, 1.15vw, 1.125rem);
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 21.6px;
   color: var(--brown);
+  text-transform: none;
 }
 
 .compare tbody td:first-child {
@@ -694,10 +714,11 @@ button {
   margin: 0 auto 1.25rem;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(2.75rem, 5.5vw, 4.5rem);
+  font-size: 72px;
   line-height: 1.05;
-  letter-spacing: 0.01em;
+  letter-spacing: 0;
   max-width: 54rem;
+  text-transform: none;
 }
 
 .page-hero__lede {
@@ -705,8 +726,9 @@ button {
   max-width: 60.5rem;
   font-family: var(--font-sans);
   font-weight: 400;
-  font-size: 1.125rem;
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 21.6px;
+  text-transform: none;
 }
 
 /* ---------- Lived Experiences ---------- */
@@ -740,16 +762,22 @@ button {
   font-family: var(--font-quote);
   font-style: italic;
   font-weight: 700;
-  font-size: clamp(2.75rem, 5vw, 5rem);
+  font-size: 80px;
   line-height: 1.05;
+  text-transform: none;
+}
+
+.lived-hero--cameron .lived-hero__names {
+  font-size: 72px;
 }
 
 .lived-hero__role {
   margin: 0 0 1.5rem;
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: clamp(1.5rem, 3vw, 2.9rem);
+  font-size: 46.77px;
   line-height: 1.1;
+  text-transform: none;
 }
 
 .lived-hero__quote {
@@ -757,15 +785,21 @@ button {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 500;
-  font-size: clamp(1.1rem, 1.5vw, 1.375rem);
+  font-size: 22px;
   line-height: 1.25;
   max-width: 35rem;
+  text-transform: none;
+}
+
+.lived-hero--cameron .lived-hero__quote {
+  font-size: 23.69px;
 }
 
 .lived-hero__attr {
   margin: 0.85rem 0 0;
-  font-size: 1.125rem;
+  font-size: 18px;
   font-weight: 400;
+  text-transform: none;
 }
 
 .lived-body {
@@ -784,9 +818,10 @@ button {
 
 .lived-body__col {
   position: relative;
-  font-size: 1.125rem;
-  line-height: 1.2;
+  font-size: 18px;
+  line-height: 21.6px;
   color: #49362e;
+  text-transform: none;
 }
 
 .lived-body__col p {
@@ -800,10 +835,12 @@ button {
   font-family: var(--font-serif);
   font-style: italic;
   font-weight: 500;
-  font-size: 1.375rem;
+  font-size: 22px;
+  line-height: 1.15;
   color: #49362e;
   position: relative;
   z-index: 1;
+  text-transform: none;
 }
 
 .lived-watermark {
@@ -812,7 +849,7 @@ button {
   top: 0.5rem;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: clamp(6rem, 12vw, 10rem);
+  font-size: 304px;
   line-height: 0.85;
   color: rgba(248, 20, 149, 0.08);
   pointer-events: none;
@@ -826,7 +863,7 @@ button {
 }
 
 .lived-footnote {
-  font-size: 0.6875rem !important;
+  font-size: 11px !important;
   margin-top: 1.25rem !important;
 }
 
@@ -834,9 +871,10 @@ button {
   margin: 1.5rem 0 0;
   font-family: var(--font-serif);
   font-style: italic;
-  font-size: clamp(1.15rem, 1.6vw, 1.58rem);
+  font-size: 25.29px;
   line-height: 1.25;
   color: #ec168f;
+  text-transform: none;
 }
 
 .lived-pullquote cite {
@@ -844,8 +882,9 @@ button {
   margin-top: 0.75rem;
   font-family: var(--font-sans);
   font-style: normal;
-  font-size: 1.15rem;
+  font-size: 18.38px;
   text-align: right;
+  text-transform: none;
 }
 
 .lived-inline-quote {
@@ -858,9 +897,10 @@ button {
   margin-top: 2rem;
   font-family: var(--font-display);
   font-weight: 600;
-  font-size: clamp(1.75rem, 3vw, 2.75rem);
+  font-size: 131px;
   line-height: 1.15;
   color: rgba(248, 20, 149, 0.35);
+  text-transform: none;
 }
 
 .lived-echo p {
@@ -872,8 +912,10 @@ button {
   text-align: center;
   font-style: italic;
   font-weight: 400;
-  font-size: 1.125rem;
+  font-size: 18px;
+  font-weight: 300;
   color: #49362e;
+  text-transform: none;
 }
 
 .lived-bridge--cta a {
@@ -918,8 +960,9 @@ button {
   margin: 0;
   font-family: var(--font-sans);
   font-weight: 700;
-  font-size: 1.125rem;
+  font-size: 18px;
   color: var(--brown);
+  text-transform: none;
 }
 
 .resource__tags {
@@ -929,17 +972,20 @@ button {
 }
 
 .tag--sm {
-  min-height: 1.55rem;
+  min-height: 25px;
   padding: 0.15rem 0.65rem;
-  font-size: 1rem;
+  font-size: 16px;
+  line-height: 18.75px;
+  text-transform: none;
 }
 
 .resource__body {
   margin: 0;
-  font-size: 1.125rem;
-  line-height: 1.2;
-  font-weight: 400;
+  font-size: 18px;
+  line-height: 21.6px;
+  font-weight: 700;
   color: var(--brown);
+  text-transform: none;
 }
 
 .resource__image {
@@ -987,14 +1033,17 @@ button {
   margin: 0 0 0.4rem;
   font-family: var(--font-sans);
   font-weight: 500;
-  font-size: 0.9375rem;
+  font-size: 15px;
   line-height: 1.25;
+  font-weight: 400;
+  text-transform: none;
 }
 
 .reading-card__cite {
   margin: 0;
-  font-size: 0.9375rem;
+  font-size: 15px;
   line-height: 1.25;
   font-weight: 400;
   opacity: 0.95;
+  text-transform: none;
 }

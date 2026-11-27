@@ -75,7 +75,14 @@ function TimelineItem({
           className="timeline__panel timeline__default"
           aria-hidden={active}
         >
-          <h3 className="timeline__title">{entry.title}</h3>
+          <h3 className="timeline__title">
+            {entry.title.split("\n").map((line, i, arr) => (
+              <span key={i}>
+                {line}
+                {i < arr.length - 1 ? <br /> : null}
+              </span>
+            ))}
+          </h3>
           {entry.paragraphs.map((p, i) => (
             <p className="timeline__copy" key={i}>
               {underlineText(p, entry.underlines)}
@@ -92,7 +99,12 @@ function TimelineItem({
               entry.summary.accent === "pink" ? " timeline__title--hot" : ""
             }`}
           >
-            {entry.title}
+            {entry.title.split("\n").map((line, i, arr) => (
+              <span key={i}>
+                {line}
+                {i < arr.length - 1 ? <br /> : null}
+              </span>
+            ))}
           </p>
           <p
             className={`summary-headline summary-headline--${entry.summary.accent}`}

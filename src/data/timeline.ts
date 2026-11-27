@@ -92,7 +92,7 @@ export const timeline: TimelineEntry[] = [
       { text: "marriages are legally recognised", accent: "pink" },
     ],
     summary: {
-      headline: "QUEER COUPLES RESTRICTED FROM ADOPTING TOGETHER",
+      headline: "QUEER COUPLES    RESTRICTED FROM ADOPTING TOGETHER",
       accent: "pink",
     },
   },
@@ -135,7 +135,7 @@ export const timeline: TimelineEntry[] = [
     ],
     underlines: [{ text: "3 January 2023", accent: "blue" }],
     summary: {
-      headline: "relations BETWEEN GAY MEN NOW LEGAL",
+      headline: "relations BETWEEN      GAY MEN NOW LEGAL",
       accent: "blue",
       images: [
         "/assets/timeline/2022-repeal-a.jpg",
@@ -147,7 +147,7 @@ export const timeline: TimelineEntry[] = [
     id: "2023-health",
     year: null,
     tags: [{ label: "Parenthood", accent: "pink" }],
-    title: "Healthcare Services Regulations: Regulation 31 Implemented",
+    title: "Healthcare Services Regulations:\nRegulation 31 Implemented",
     paragraphs: [
       "Introduced in 2023, the Healthcare Services (Assisted Reproduction Service) Regulations established the regulatory framework for assisted reproduction services. Elective egg freezing became available to women aged 21 to below 38 from July that year.",
       "However, only legally married couples can use the frozen eggs for procreation, excluding queer couples from accessing this pathway to parenthood.",
