@@ -231,6 +231,11 @@ button {
   margin: 0 0 1.35em;
 }
 
+/* Extra 20px between the two left-column body paragraphs */
+.intro__col--left > p:not(.intro__footnote):first-of-type {
+  margin-bottom: calc(1.35em + 20px);
+}
+
 .intro__col p:last-child {
   margin-bottom: 0;
 }
