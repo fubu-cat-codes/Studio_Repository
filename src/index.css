@@ -905,8 +905,8 @@ button {
 }
 
 .lived-hero--cameron .lived-hero__copy {
-  /* +12% then +10% more → 1.232; shift right 15px */
-  transform: translateX(15px) scale(1.232);
+  /* prior 1.232 × 0.95; shift right 15px */
+  transform: translateX(15px) scale(1.1704);
   transform-origin: center center;
 }
 
