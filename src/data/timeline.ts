@@ -160,7 +160,7 @@ export const timeline: TimelineEntry[] = [
     bodyWidth: 476.8,
     paragraphs: [
       "Introduced alongside the repeal of Section 377A, Article 156 of the\nConstitution protects the Government’s ability to define and promote\nmarriage as a union between a man and a woman.",
-      "It also shields marriage-related laws and government policies based on this definition from constitutional challenges, including those concerning housing, adoption and other areas of public life.",
+      "It also shields marriage-related laws and government policies based on\nthis definition from constitutional challenges, including those concerning housing, adoption and other areas of public life.",
     ],
     underlines: [
       {
