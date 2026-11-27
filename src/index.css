@@ -1267,19 +1267,12 @@ button {
 
 .reading-card__cover {
   width: 100%;
-  height: auto;
-  aspect-ratio: 3 / 4.4;
-  object-fit: cover;
-  object-position: top center;
-  margin: 0 auto 1rem;
-  background: rgba(255, 255, 255, 0.12);
-}
-
-/* SQ21: show full cover framing from reference */
-.reading-card--sq21 .reading-card__cover {
-  aspect-ratio: 566 / 918;
-  object-fit: cover;
+  height: clamp(20rem, 36vw, 28.5rem);
+  aspect-ratio: auto;
+  object-fit: contain;
   object-position: center center;
+  margin: 0 auto 1rem;
+  background: transparent;
 }
 
 .reading-card__title {
