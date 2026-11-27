@@ -12,7 +12,8 @@ function LivedEchoOverlay() {
     let hideTimer = 0;
 
     const schedule = () => {
-      const delay = 45_000 + Math.random() * 60_000;
+      /* ≥35s and <60s */
+      const delay = 35_000 + Math.random() * 25_000;
       showTimer = window.setTimeout(() => {
         setVisible(true);
         hideTimer = window.setTimeout(() => {
