@@ -497,6 +497,7 @@ button {
   font-style: normal;
   color: var(--brown);
   text-transform: none;
+  white-space: pre-line;
 }
 
 .timeline__copy + .timeline__copy {
