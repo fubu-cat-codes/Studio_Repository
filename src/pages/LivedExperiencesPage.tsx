@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { Reveal } from "../components/Reveal";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
 
-/** Flash echo phrases over Cameron body copy at random ≥45s intervals. */
+/** Flash echo phrases over Cameron body copy at random ≥15s & <35s intervals. */
 function LivedEchoOverlay() {
   const [visible, setVisible] = useState(false);
 
@@ -12,8 +12,8 @@ function LivedEchoOverlay() {
     let hideTimer = 0;
 
     const schedule = () => {
-      /* ≥20s and <45s */
-      const delay = 20_000 + Math.random() * 25_000;
+      /* ≥15s and <35s */
+      const delay = 15_000 + Math.random() * 20_000;
       showTimer = window.setTimeout(() => {
         setVisible(true);
         hideTimer = window.setTimeout(() => {
