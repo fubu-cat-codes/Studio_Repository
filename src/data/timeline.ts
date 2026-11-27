@@ -147,7 +147,7 @@ export const timeline: TimelineEntry[] = [
     id: "2023-health",
     year: null,
     tags: [{ label: "Parenthood", accent: "pink" }],
-    title: "Healthcare Services Regulations:\nRegulation 31 Implemented",
+    title: "Healthcare Services Regulations: \nRegulation 31 Implemented",
     paragraphs: [
       "Introduced in 2023, the Healthcare Services (Assisted Reproduction Service) Regulations established the regulatory framework for assisted reproduction services. Elective egg freezing became available to women aged 21 to below 38 from July that year.",
       "However, only legally married couples can use the frozen eggs for procreation, excluding queer couples from accessing this pathway to parenthood.",
