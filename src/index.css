@@ -1100,8 +1100,8 @@ button {
 
 /* ---------- Community ---------- */
 .community .page-hero__lede {
-  /* Shorter measure than default page-hero lede */
-  max-width: 42rem;
+  /* Between shortened 42rem and original 60.5rem */
+  max-width: 51rem;
 }
 
 .community__list {
