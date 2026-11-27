@@ -1081,7 +1081,7 @@ button {
 .lived-pullquote cite {
   /* Figma: Innovator Grotesk Regular */
   display: block;
-  margin-top: 0.75rem;
+  margin-top: calc(0.75rem - 15px);
   font-family: var(--font-sans);
   font-style: normal;
   font-weight: 400;
