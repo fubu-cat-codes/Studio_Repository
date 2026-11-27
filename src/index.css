@@ -899,7 +899,8 @@ button {
   filter: grayscale(1) contrast(0.94) brightness(1.1);
 }
 
-.lived-hero--cally .lived-hero__copy {
+.lived-hero--cally .lived-hero__copy,
+.lived-hero--cameron .lived-hero__copy {
   text-align: center;
 }
 
@@ -941,7 +942,8 @@ button {
   text-transform: none;
 }
 
-.lived-hero--cally .lived-hero__quote {
+.lived-hero--cally .lived-hero__quote,
+.lived-hero--cameron .lived-hero__quote {
   margin-inline: auto;
 }
 
