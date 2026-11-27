@@ -513,6 +513,15 @@ button {
   color: var(--blue);
 }
 
+.summary-headline__line {
+  display: inline;
+}
+
+.summary-headline__line--center {
+  display: block;
+  text-align: center;
+}
+
 .summary-note {
   /* Figma: Instrument Serif Regular + textCase UPPER */
   position: relative;

@@ -27,6 +27,8 @@ export type TimelineEntry = {
     /** Figma WText headline box width × 0.8 — scrap offsets relative to this */
     headlineWidth: number;
     accent: TimelineAccent;
+    /** Center-align the last line so it sits between scrap photos */
+    centerLastLine?: boolean;
     note?: string;
     images?: TimelineScrap[];
   };
@@ -80,9 +82,10 @@ export const timeline: TimelineEntry[] = [
       },
     ],
     summary: {
-      headline: "marriage between same-sex couples are void",
+      headline: "marriage between\nsame-sex couples\nare void",
       headlineWidth: 446.4,
       accent: "pink",
+      centerLastLine: true,
       images: [
         {
           src: "/assets/timeline/1961-a.png",

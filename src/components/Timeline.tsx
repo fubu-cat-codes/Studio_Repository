@@ -77,11 +77,32 @@ function TimelineItem({
               ))}
             </div>
           ) : null}
-          <p
-            className={`summary-headline summary-headline--${entry.summary.accent}`}
-          >
-            {entry.summary.headline}
-          </p>
+            <p
+              className={`summary-headline summary-headline--${entry.summary.accent}${
+                entry.summary.centerLastLine
+                  ? " summary-headline--center-last"
+                  : ""
+              }`}
+            >
+              {entry.summary.headline.split("\n").map((line, i, arr) => {
+                const isLast = i === arr.length - 1;
+                const centerLast =
+                  Boolean(entry.summary.centerLastLine) && isLast;
+                return (
+                  <span
+                    key={i}
+                    className={
+                      centerLast
+                        ? "summary-headline__line summary-headline__line--center"
+                        : "summary-headline__line"
+                    }
+                  >
+                    {line}
+                    {!isLast ? <br /> : null}
+                  </span>
+                );
+              })}
+            </p>
           {entry.summary.note ? (
             <p className="summary-note">{entry.summary.note}</p>
           ) : null}
