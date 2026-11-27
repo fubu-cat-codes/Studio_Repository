@@ -1,6 +1,44 @@
+import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { Reveal } from "../components/Reveal";
 import { useDocumentTitle } from "../hooks/useDocumentTitle";
+
+/** Flash echo phrases over Cameron body copy at random ≥45s intervals. */
+function LivedEchoOverlay() {
+  const [visible, setVisible] = useState(false);
+
+  useEffect(() => {
+    let showTimer = 0;
+    let hideTimer = 0;
+
+    const schedule = () => {
+      const delay = 45_000 + Math.random() * 60_000;
+      showTimer = window.setTimeout(() => {
+        setVisible(true);
+        hideTimer = window.setTimeout(() => {
+          setVisible(false);
+          schedule();
+        }, 3_000);
+      }, delay);
+    };
+
+    schedule();
+    return () => {
+      window.clearTimeout(showTimer);
+      window.clearTimeout(hideTimer);
+    };
+  }, []);
+
+  return (
+    <div
+      className={`lived-echo${visible ? " is-visible" : ""}`}
+      aria-hidden="true"
+    >
+      <p>“Where’s the mother?”</p>
+      <p>“Your wives are off today?”</p>
+    </div>
+  );
+}
 
 export function LivedExperiencesPage() {
   useDocumentTitle("Lived Experiences — Digital Repository");
@@ -207,11 +245,8 @@ export function LivedExperiencesPage() {
                 exchange advice on surrogacy, schooling and visa matters, while
                 organising social gatherings for their families.
               </p>
-              <div className="lived-echo" aria-hidden="true">
-                <p>“Where’s the mother?”</p>
-                <p>“Your wives are off today?”</p>
-              </div>
             </div>
+            <LivedEchoOverlay />
           </div>
           <p className="lived-bridge lived-bridge--cta">
             <Link to="/community-resources">

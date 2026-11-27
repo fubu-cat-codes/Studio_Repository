@@ -1099,19 +1099,34 @@ button {
 }
 
 .lived-echo {
-  /* Figma: Queering Medium Expanded */
-  margin-top: 2rem;
+  /* Layered over Cameron body copy; usually invisible */
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.35rem;
+  pointer-events: none;
   font-family: var(--font-display);
   font-weight: 475;
-  font-size: 104.8px;
+  font-size: clamp(2.5rem, 6vw, 104.8px);
   line-height: 1.15;
-  color: rgba(248, 20, 149, 0.35);
+  color: #f81495;
+  opacity: 0;
+  transition: opacity 0.45s ease;
   text-transform: none;
   font-variation-settings: var(--queering-medium-expanded);
 }
 
+.lived-echo.is-visible {
+  opacity: 0.8;
+}
+
 .lived-echo p {
-  margin: 0.35rem 0;
+  margin: 0;
 }
 
 .lived-bridge {
