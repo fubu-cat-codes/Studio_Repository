@@ -1099,6 +1099,11 @@ button {
 }
 
 /* ---------- Community ---------- */
+.community .page-hero__lede {
+  /* Shorter measure than default page-hero lede */
+  max-width: 42rem;
+}
+
 .community__list {
   width: min(100%, var(--page-max));
   margin: 0 auto;
